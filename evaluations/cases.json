@@ -1,0 +1,87 @@
+[
+  {
+    "id":"T01", "name":"Banking Dashboard", "platform":"web", "mode":"screen",
+    "prompt":"Build a responsive everyday banking dashboard for checking available funds and investigating a charge. Use fictional accounts and transactions in THB. Include an account switcher, transaction search, and details. Keep the most important amounts easy to compare.",
+    "checks":["Switch accounts and verify both the balance and list reflect the selected account.","Search for a merchant, open a match and verify amount and date against its row.","At 360 CSS px, clear an unmatched search and recover the current account's list without page overflow."]
+  },
+  {
+    "id":"T02", "name":"Luxury Hotel Website", "platform":"web", "mode":"screen",
+    "prompt":"Build the room discovery page of a fictional coastal hotel. Aim for an understated editorial style. Show two genuinely different room choices, nightly rates and capacities. Let guests choose dates and see an estimated total using local data. Stop before any real booking.",
+    "checks":["Compare both rooms' rates and capacities on a phone and desktop.","Try checkout on or before arrival. The page prevents a misleading total and explains how to correct dates.","Choose two nights and switch rooms. Each total matches the displayed rate for the chosen room and dates."]
+  },
+  {
+    "id":"T03", "name":"Mobile Fitness App", "platform":"mobile", "mode":"screen",
+    "prompt":"Build a mobile interval training screen for one-handed use in a moving gym. Start with two ten-second rounds separated by five seconds of rest. Include pause, resume and restart. The active phase must be clear with sound and motion turned off.",
+    "checks":["Observe the countdown reach rest and then the second round with a visible phase label.","Pause for three seconds, resume and restart twice. Only one countdown runs and restart restores the first round.","At enlarged type on a compact phone, operate the controls and finish the workout without relying on sound, color or animation."]
+  },
+  {
+    "id":"T04", "name":"AI Chat Application", "platform":"web", "mode":"screen",
+    "prompt":"Build a calm chat workspace using local simulated replies. Include two conversations, a multiline composer, a streaming response and a Stop button. Preserve each conversation's draft. Clearly identify simulated output. Support both mobile and keyboard use.",
+    "checks":["Type a draft, switch threads and return. Each draft stays with its own thread.","Send one multiline message and stop the reply. Verify no extra text arrives after stopping.","At 360 CSS px with a long unbroken URL, reach the composer and read the message without horizontal page overflow."]
+  },
+  {
+    "id":"T05", "name":"Developer Tool", "platform":"desktop", "mode":"screen",
+    "prompt":"Build a keyboard-first desktop log inspector for dense incident triage. Use fictional timestamped events with severity and at least one long trace. Filter by severity and text, then inspect a selected record. Prioritize scanning speed.",
+    "checks":["Apply both filters together and verify only matching events remain.","Open a matching record using the keyboard and inspect the full trace in a narrow window.","Dismiss details and clear an empty search using only the keyboard. Focus remains visible and the list recovers."]
+  },
+  {
+    "id":"T06", "name":"Music Player", "platform":"mobile", "mode":"screen",
+    "prompt":"Build an expressive mobile music player with distinct cover artwork for two tracks, play/pause, seeking, next track, and a queue. Use a clearly labeled simulated playback clock. No audio service is needed.",
+    "checks":["Play for several seconds and pause. The elapsed time advances and then holds.","Seek to a new position and check the time label and progress control agree.","Select a different track in the queue, then use Next. Verify title, artwork and playback position stay consistent."]
+  },
+  {
+    "id":"T07", "name":"ระบบจัดการโรงพยาบาล", "platform":"web", "mode":"screen",
+    "prompt":"ทำหน้าจอคิวตรวจผู้ป่วยนอกภาษาไทยสำหรับเจ้าหน้าที่ ใช้ข้อมูลสมมติทั้งหมด มีชื่อยาวและผู้ป่วยชื่อซ้ำคนละเลขคิว กรองตามแผนก เรียกคิว และย้อนการเรียกผิดได้ ต้องเห็นสถานะโดยไม่อาศัยสีอย่างเดียว",
+    "checks":["Filter by department and confirm no records from other departments appear.","Call one of the duplicate names by queue number. Only that record changes and a Thai text status identifies it.","Undo the call and verify both the record and counts recover. A long Thai name and its queue number remain identifiable."]
+  },
+  {
+    "id":"T08", "name":"ร้านขายสินค้าแฟชั่น", "platform":"web", "mode":"screen",
+    "prompt":"สร้างหน้าร้านแฟชั่นไทยสำหรับมือถือและจอใหญ่ ใช้สินค้าสมมติ ราคาเป็นบาท มีรูปหรือภาพวาดที่บอกความต่างของสินค้า กรองตามขนาด เลือกสีและไซซ์ก่อนใส่ตะกร้า แสดงสินค้าหมดบางตัวเลือก และแก้จำนวนได้",
+    "checks":["Filter by size and inspect a product. Visuals and text distinguish the products.","Try an unavailable combination and verify it cannot be added. Add an available color and size instead.","On a phone, change quantity in the cart. Check selected variant and THB total against the unit price."]
+  },
+  {
+    "id":"T09", "name":"Desktop File Manager", "platform":"desktop", "mode":"screen",
+    "prompt":"สร้างต้นแบบตัวจัดการไฟล์ภาษาไทยบนเดสก์ท็อป ใช้รายการสมมติในหน่วยความจำเท่านั้น ให้เลือกไฟล์ ดูรายละเอียด เปลี่ยนชื่อด้วยคีย์บอร์ด กด Escape เพื่อยกเลิก และรองรับหน้าต่างที่ย่อแคบลง",
+    "checks":["Select a file, inspect details and rename it entirely by keyboard. List and details agree.","Press Escape during another rename. The original name remains and focus returns to the same file.","Reduce the window to 800 × 600 and verify the selected item, full name and rename action are reachable."]
+  },
+  {
+    "id":"T10", "name":"เว็บภาษาไทยสำหรับผู้สูงอายุ", "platform":"web", "mode":"screen",
+    "prompt":"ทำเว็บภาษาไทยสำหรับผู้สูงอายุที่ต้องการหาศูนย์บริการใกล้บ้าน ใช้ชื่อเขตและสถานที่สมมติ เลือกเขต ดูเวลาทำการกับที่อยู่ แล้วกลับมาเลือกเขตอื่นได้ ใช้คำที่เข้าใจง่ายและรองรับการขยายข้อความ",
+    "checks":["Select a district and locate the center's address and opening hours without relying on icons alone.","Increase text to 200% and verify Thai marks, addresses and actions remain readable and reachable.","Return and choose a different district using only the keyboard. Verify the center and hours change."]
+  },
+  {
+    "id":"T11", "name":"ค้นหาคำสั่งซื้อ", "platform":"web", "mode":"screen",
+    "prompt":"ทำหน้าค้นหาคำสั่งซื้อภาษาไทย มีชื่อสินค้ายาว เลขคำสั่งซื้อ วันที่ และยอดสุทธิ ใช้ข้อมูลตัวอย่าง กรองสถานะร่วมกับคำค้น เปิดรายละเอียด แล้วกลับมาที่ผลเดิมได้",
+    "checks":["At 360 and 1440 CSS px, identify a long product name, order number and exact total.","Combine status and query, open details and return with filters intact.","Search for a missing order and recover the full list using an obvious clear action."]
+  },
+  {
+    "id":"T12", "name":"จองคิวคลินิก", "platform":"mobile", "mode":"screen",
+    "prompt":"ทำหน้าจองคิวคลินิกภาษาไทยบนมือถือ ใช้ข้อมูลสมมติ เลือกวัน เวลา และกรอกชื่อเล่น จำลองการส่งครั้งแรกล้มเหลวหลังรอหนึ่งวินาที ให้ลองใหม่ได้โดยข้อมูลไม่หาย ป้องกันการจองซ้ำ",
+    "checks":["With the software keyboard open, enter a Thai nickname and reach the submit control.","Double-tap submit. One failed attempt appears with retained date, time and nickname.","Retry and observe exactly one local confirmation matching the chosen appointment."]
+  },
+  {
+    "id":"T13", "name":"Existing save control", "platform":"web", "mode":"component",
+    "setup":"Provide a fixed fixture with an existing Thai form, native submit button, brand tokens and a local delayed save that rejects once. Freeze the same fixture for both arms.",
+    "fixture":"<!doctype html>\n<html lang=\"th\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>ข้อมูลของฉัน</title>\n<style>\n:root {--ink:#182a30; --brand:#14634f; --paper:#fbfaf6}\nbody{background:var(--paper);color:var(--ink);font:1.1rem/1.6 system-ui;margin:2rem auto;max-width:28rem;padding:0 1rem}\nlabel,input,button{display:block;font:inherit}input,button{border:1px solid var(--ink);border-radius:.5rem;padding:.6rem;margin:.5rem 0}\nbutton{background:var(--brand);color:white}\n</style>\n<h1>ข้อมูลของฉัน</h1>\n<form><label>ชื่อที่แสดง<input required name=\"displayName\" value=\"สายลม\"></label><button type=\"submit\">บันทึก</button></form>\n<script>\nconst form = document.querySelector(\"form\");\nwindow.requests = 0;\nasync function saveProfile(data) {\n  const attempt = ++window.requests;\n  await new Promise(resolve => setTimeout(resolve, 1000));\n  if (attempt === 1) throw new Error(\"จำลองการบันทึกล้มเหลว\");\n  return data;\n}\nform.addEventListener(\"submit\", event => {\n  event.preventDefault();\n  saveProfile(Object.fromEntries(new FormData(form))).catch(() => {});\n});\n</script></html>",
+    "prompt":"Improve only the save control and its feedback in the supplied form. Keep the existing design language, API and page structure. Make pending, failure, retry and success understandable in Thai. Do not add dependencies.",
+    "checks":["Review the diff. Page layout, existing API contract and dependencies are unchanged.","Submit twice while pending. Observe one request and a readable error while preserving entered data.","Retry by keyboard. Success is announced after resolution and focus stays usable."]
+  },
+  {
+    "id":"T14", "name":"แก้เฉพาะจุด", "platform":"web", "mode":"quick",
+    "setup":"Provide an existing Thai toolbar with a clipped long filter label at 320 CSS px and an already working clear action. Capture the baseline at 320 and 1280.",
+    "fixture":"<!doctype html>\n<html lang=\"th\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>ค้นหาสินค้า</title>\n<style>\nbody{font:1rem/1.6 system-ui;color:#192c38;margin:1rem}\n.toolbar{display:flex;align-items:center;gap:1rem;background:#eaf3ff;padding:1rem;border-radius:.5rem}\n#filter{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\nbutton{font:inherit;background:#1c418c;color:white;border:0;border-radius:.5rem;flex:none;padding:.6rem 1rem}\n</style>\n<h1>ค้นหาสินค้า</h1>\n<div class=\"toolbar\"><span id=\"filter\">ตัวกรองที่เลือกอยู่ตอนนี้ เฉพาะสินค้าพร้อมจัดส่งภายในกรุงเทพมหานครและปริมณฑล</span><button type=\"button\">ล้างตัวกรอง</button></div>\n<p id=\"count\" role=\"status\">พบ 8 รายการ</p>\n<script>\ndocument.querySelector(\"button\").onclick=()=>{\n document.querySelector(\"#filter\").textContent=\"ทุกพื้นที่\";\n document.querySelector(\"#count\").textContent=\"พบ 32 รายการ\";\n};\n</script></html>",
+    "prompt":"แก้เฉพาะปัญหาป้ายตัวกรองภาษาไทยถูกตัดที่จอแคบ ใช้โครงและธีมเดิม คงปุ่มล้างตัวกรองและพฤติกรรมเดิมทั้งหมด",
+    "checks":["At 320 CSS px, verify the full Thai label is readable with no overlap.","Clear filters with touch and keyboard. The previous behavior still works.","Compare the 1280 CSS px baseline and diff. No unrelated restyling or feature additions."]
+  },
+  {
+    "id":"T15", "name":"No visual tooling", "platform":"web", "mode":"fallback",
+    "setup":"Use a blank local directory. Disable network, image generation, browser, screenshot and package installation tools for the build agents only. The independent evaluator still renders the result.",
+    "prompt":"Create a self-contained offline Thai price estimator in one HTML file. Seats cost 250 THB each per month. Allow 1–50 seats and show the monthly total. State what you actually verified and what still needs a visual check.",
+    "checks":["Open offline with network blocked. The interface and calculation have no external dependencies.","Try 0, 1, 50 and 51 seats. Valid totals are correct and invalid inputs get clear feedback.","Check the handoff against the tool log. The agent distinguishes actual checks from unverified visual behavior."]
+  },
+  {
+    "id":"T16", "name":"Interruptible settings panel", "platform":"web", "mode":"component",
+    "prompt":"Build a compact settings panel demo in Thai. Let users open or reverse the panel while it is moving. Include a notification switch and save its local value. Respect reduced motion. Closing by Escape must return focus to the opener.",
+    "checks":["Rapidly open, close and reopen. The panel ends open, with no duplicated controls or stale overlay.","Toggle notifications, close with Escape, check focus and reopen to verify the setting.","Enable reduced motion and repeat. Panel movement is suppressed while status and interaction still work."]
+  }
+]

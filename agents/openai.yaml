@@ -1,0 +1,4 @@
+interface:
+  display_name: "Premium Frontend"
+  short_description: "Design and verify distinctive web, mobile and desktop UI"
+  default_prompt: "Use $premium-frontend to implement and verify an accessible, distinctive interface suited to this product and its audience."

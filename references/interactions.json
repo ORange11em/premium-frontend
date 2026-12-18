@@ -1,0 +1,920 @@
+[
+  {
+    "id": "toggle",
+    "name": "Animated Toggle",
+    "thai": "สวิตช์เลื่อนไปยังสถานะเปิดหรือปิด",
+    "use": "Settings switches with immediate effect",
+    "avoid": "Pending approval or destructive changes",
+    "defaults": "Track/thumb 180ms ease-out, update checked immediately",
+    "fallback": "Static checked state and label"
+  },
+  {
+    "id": "press",
+    "name": "Press Feedback",
+    "thai": "ปุ่มยุบลงเมื่อกดและเด้งคืนเมื่อปล่อย",
+    "use": "Frequent button taps",
+    "avoid": "Moving the hit box",
+    "defaults": "Scale visual child to .97 for 90ms, release on cancel",
+    "fallback": "Change surface color on press"
+  },
+  {
+    "id": "magnet",
+    "name": "Magnetic Button",
+    "thai": "ปุ่มขยับตามแรงดึงของเคอร์เซอร์",
+    "use": "One roomy promotional CTA with a fine pointer",
+    "avoid": "Touch, precision tools or transactions",
+    "defaults": "Move inner artwork ≤8px, 180ms return",
+    "fallback": "Fixed target and focus ring"
+  },
+  {
+    "id": "confetti",
+    "name": "Confetti Animation",
+    "thai": "โปรยกระดาษสีเพื่อฉลองความสำเร็จ",
+    "use": "First milestone or completed goal",
+    "avoid": "Recurring saves, flashing bursts",
+    "defaults": "18 pieces, 700ms once, ignore pointer events",
+    "fallback": "Inline confirmation"
+  },
+  {
+    "id": "morph",
+    "name": "Icon Morphing",
+    "thai": "ไอคอนเปลี่ยนรูปต่อเนื่องเมื่อสลับสถานะ",
+    "use": "Menu to close or play to pause",
+    "avoid": "Unrelated commands",
+    "defaults": "Rotate matched strokes over 180ms, update accessible name",
+    "fallback": "Swap icons and names immediately"
+  },
+  {
+    "id": "counter",
+    "name": "Animated Counter",
+    "thai": "ตัวเลขพลิกเปลี่ยนค่าอย่างต่อเนื่อง",
+    "use": "Showing a count delta",
+    "avoid": "Critical prices or rapid live feeds",
+    "defaults": "Tabular digits, 280ms, expose only final number",
+    "fallback": "Set final text immediately"
+  },
+  {
+    "id": "hover",
+    "name": "Hover Effect",
+    "thai": "ยกปุ่มและเพิ่มเงาเมื่อชี้เมาส์",
+    "use": "Discoverable mouse and trackpad targets",
+    "avoid": "Hiding essential actions from touch users",
+    "defaults": "120ms color transition on hover-capable devices",
+    "fallback": "Visible label, focus and pressed states"
+  },
+  {
+    "id": "ripple",
+    "name": "Ripple Effect",
+    "thai": "คลื่นแผ่ออกจากจุดที่แตะ",
+    "use": "Touch feedback on material controls",
+    "avoid": "Overflow outside button bounds",
+    "defaults": "Clip to target, 260ms ease-out from contact point",
+    "fallback": "Pressed fill"
+  },
+  {
+    "id": "scale",
+    "name": "Scale Animation",
+    "thai": "ย่อและขยายเพื่อดึงจุดสนใจ",
+    "use": "Selected favorites and tool icons",
+    "avoid": "Scaling readable text",
+    "defaults": "Scale icon to 1.08 and settle within 200ms",
+    "fallback": "Filled icon plus selection state"
+  },
+  {
+    "id": "focus",
+    "name": "Focus Ring",
+    "thai": "เส้นเน้นองค์ประกอบที่กำลังรับโฟกัส",
+    "use": "Keyboard navigation, dialogs, form fields",
+    "avoid": "Delaying or clipping the outline",
+    "defaults": "Instant 2px outline, 2px gap, check contrast across surfaces",
+    "fallback": "Retain native focus indicator"
+  },
+  {
+    "id": "haptic",
+    "name": "Haptic Feedback",
+    "thai": "สั่นตอบรับการสัมผัสบนอุปกรณ์ที่รองรับ",
+    "use": "Supported mobile confirmations",
+    "avoid": "Critical signals conveyed only by vibration",
+    "defaults": "One platform feedback event, honor user settings",
+    "fallback": "Text with state icon"
+  },
+  {
+    "id": "state",
+    "name": "Button State Transition",
+    "thai": "ปุ่มแสดงลำดับการบันทึกจนเสร็จ",
+    "use": "Asynchronous form saves",
+    "avoid": "Fake waiting or repeated submissions",
+    "defaults": "Set pending immediately, maintain width, unlock on resolution",
+    "fallback": "Persistent status and retry"
+  },
+  {
+    "id": "page",
+    "name": "Page Transition",
+    "thai": "เปลี่ยนจากหน้าหนึ่งไปอีกหน้าอย่างลื่นไหล",
+    "use": "Document navigation and drill-down",
+    "avoid": "Delaying keyboard focus, trapping browser history",
+    "defaults": "200ms crossfade, restore scroll and meaningful focus",
+    "fallback": "Instant content swap"
+  },
+  {
+    "id": "shared",
+    "name": "Shared Element Transition",
+    "thai": "ขยายภาพเดิมเข้าสู่หน้ารายละเอียด",
+    "use": "Thumbnail to detail view",
+    "avoid": "Unstable element IDs or recycled list rows",
+    "defaults": "Match one stable ID, 300ms transform, restore focus on back",
+    "fallback": "Open details immediately"
+  },
+  {
+    "id": "layout",
+    "name": "Layout Animation",
+    "thai": "จัดวางการ์ดใหม่อย่างต่อเนื่อง",
+    "use": "Reflow from filters or expanding cards",
+    "avoid": "Animating every keystroke in a large table",
+    "defaults": "220ms transform on affected siblings",
+    "fallback": "Apply final layout instantly"
+  },
+  {
+    "id": "stagger",
+    "name": "Stagger Animation",
+    "thai": "ให้แต่ละชิ้นทยอยปรากฏตามลำดับ",
+    "use": "Revealing a short collection",
+    "avoid": "Large grids or blocking controls",
+    "defaults": "30ms offsets, cap total delay at 120ms",
+    "fallback": "Show all items together"
+  },
+  {
+    "id": "fade",
+    "name": "Fade In / Fade Out",
+    "thai": "ค่อย ๆ ปรากฏและจางหาย",
+    "use": "Subtle content replacement",
+    "avoid": "Making actionable controls transparent",
+    "defaults": "150ms opacity, immediately deactivate departing controls",
+    "fallback": "Instant visibility toggle"
+  },
+  {
+    "id": "slide",
+    "name": "Slide Transition",
+    "thai": "เลื่อนแผงเข้าและออกจากขอบหน้าจอ",
+    "use": "Drawer or contextual sheet",
+    "avoid": "Large full-screen travel during frequent tasks",
+    "defaults": "220ms ease-out, reverse on dismissal",
+    "fallback": "Instant open with focus management"
+  },
+  {
+    "id": "reveal",
+    "name": "Reveal Animation",
+    "thai": "เปิดเผยรูปภาพผ่านกรอบที่ขยายออก",
+    "use": "Unveiling product images",
+    "avoid": "Hiding key content until scripts load",
+    "defaults": "260ms inset clip after decode, visible by default",
+    "fallback": "Full image"
+  },
+  {
+    "id": "parallax",
+    "name": "Parallax Scrolling",
+    "thai": "เลื่อนฉากหน้าและฉากหลังต่างความเร็ว",
+    "use": "Short atmospheric landscape scene",
+    "avoid": "Reading flows or forced scrolling",
+    "defaults": "Limit decorative offset to 16px, preserve native scroll",
+    "fallback": "Static layers"
+  },
+  {
+    "id": "scroll",
+    "name": "Scroll-driven Animation",
+    "thai": "ความคืบหน้าของภาพสัมพันธ์กับการเลื่อน",
+    "use": "Reading progress or a visual explainer",
+    "avoid": "Scroll hijacking or mandatory animation",
+    "defaults": "Bind progress to native scroll, clamp from 0 to 1",
+    "fallback": "Static illustration with section labels"
+  },
+  {
+    "id": "flip",
+    "name": "FLIP Animation",
+    "thai": "สลับตำแหน่งด้วยเทคนิค FLIP",
+    "use": "Reordering a keyed collection",
+    "avoid": "Repeated layout reads mixed with writes",
+    "defaults": "Batch First/Last rects, Invert transform, Play to identity in 220ms",
+    "fallback": "Apply new order and preserve focus"
+  },
+  {
+    "id": "choreo",
+    "name": "Motion Choreography",
+    "thai": "จัดจังหวะให้หลายส่วนเคลื่อนสัมพันธ์กัน",
+    "use": "Panel with heading and action group",
+    "avoid": "Serial animations delaying input",
+    "defaults": "Enter panel in 220ms, overlap child reveal by 150ms",
+    "fallback": "Render final composition"
+  },
+  {
+    "id": "view",
+    "name": "View Transitions API",
+    "thai": "เปลี่ยนมุมมองด้วย API ของเบราว์เซอร์",
+    "use": "Same-document navigation with native View Transitions API",
+    "avoid": "Assuming universal browser availability",
+    "defaults": "Feature-test document.startViewTransition, one named pair, 220ms",
+    "fallback": "Run same DOM update directly"
+  },
+  {
+    "id": "skeleton",
+    "name": "Skeleton Loading",
+    "thai": "วางโครงของเนื้อหาก่อนโหลดเสร็จ",
+    "use": "Predictable delayed list content",
+    "avoid": "Illustrating unknown shapes or endless loading",
+    "defaults": "Reserve final geometry immediately, hide placeholders from assistive tech",
+    "fallback": "Stable region with loading status"
+  },
+  {
+    "id": "shimmer",
+    "name": "Shimmer Effect",
+    "thai": "แสงไล่ผ่านโครงระหว่างรอข้อมูล",
+    "use": "Short wait on a small placeholder",
+    "avoid": "Continuous motion in every row",
+    "defaults": "One low-contrast 1100ms sweep on grouped skeleton",
+    "fallback": "Static skeleton"
+  },
+  {
+    "id": "optimistic",
+    "name": "Optimistic UI",
+    "thai": "อัปเดตทันทีและย้อนคืนได้เมื่อส่งไม่สำเร็จ",
+    "use": "Low-risk reversible likes and labels",
+    "avoid": "Payments and irreversible submissions",
+    "defaults": "Snapshot, apply once, reconcile by request ID, roll back failures",
+    "fallback": "Show pending state until server confirms"
+  },
+  {
+    "id": "toast",
+    "name": "Toast Notification",
+    "thai": "แสดงข้อความสั้น ๆ แล้วปิดอัตโนมัติ",
+    "use": "Incidental copy or saved feedback",
+    "avoid": "Essential instructions, errors or sole undo opportunity",
+    "defaults": "Polite status, 4s for short copy, keep result discoverable",
+    "fallback": "Inline confirmation"
+  },
+  {
+    "id": "snack",
+    "name": "Snackbar",
+    "thai": "แจ้งผลพร้อมปุ่มให้ดำเนินการต่อ",
+    "use": "Reversible low-risk action with undo",
+    "avoid": "Exclusive timed access to important recovery",
+    "defaults": "Pause dismissal on hover/focus, offer persistent recovery route",
+    "fallback": "Inline undo action"
+  },
+  {
+    "id": "validation",
+    "name": "Inline Validation",
+    "thai": "ตรวจข้อความขณะพิมพ์ในช่องกรอก",
+    "use": "Form field errors after blur or submission",
+    "avoid": "Flagging unfinished text during IME composition",
+    "defaults": "Associate hint and error, cancel stale async validation, preserve input",
+    "fallback": "Validation summary linked to fields"
+  },
+  {
+    "id": "success",
+    "name": "Success Animation",
+    "thai": "วาดเครื่องหมายถูกเมื่อทำสำเร็จ",
+    "use": "Confirmed save or completed upload",
+    "avoid": "Celebration before confirmation",
+    "defaults": "Check stroke 240ms once, polite text update",
+    "fallback": "Static check and final status"
+  },
+  {
+    "id": "error",
+    "name": "Error Feedback",
+    "thai": "แจ้งสาเหตุพร้อมจังหวะสั่นเตือน",
+    "use": "Failed submission or invalid input",
+    "avoid": "Color-only warnings, repeated shake",
+    "defaults": "Lead with cause and fix, optionally nudge 3px once in 140ms",
+    "fallback": "Persistent error linked to field, retry"
+  },
+  {
+    "id": "empty",
+    "name": "Empty State",
+    "thai": "สลับระหว่างรายการว่างกับมีข้อมูล",
+    "use": "First use or zero search results",
+    "avoid": "Using an empty state to conceal failures",
+    "defaults": "Name cause and one next action, optional 120ms fade",
+    "fallback": "Static text and clear filters action"
+  },
+  {
+    "id": "progress",
+    "name": "Progress Indicator",
+    "thai": "ติดตามความคืบหน้าเป็นเปอร์เซ็นต์",
+    "use": "Known upload or job completion",
+    "avoid": "Invented percentages",
+    "defaults": "Use measured values, animate visual fill 120ms, announce milestones",
+    "fallback": "Numeric progress or indeterminate status"
+  },
+  {
+    "id": "undo",
+    "name": "Undo Interaction",
+    "thai": "ย้อนกลับไปยังค่าก่อนแก้ไข",
+    "use": "Recoverable archive, reorder or edit",
+    "avoid": "Promising recovery for committed irreversible work",
+    "defaults": "Store prior state with item ID, expose undo command",
+    "fallback": "Persistent history or restore link"
+  },
+  {
+    "id": "drag",
+    "name": "Drag and Drop",
+    "thai": "ลากวัตถุไปวางในพื้นที่เป้าหมาย",
+    "use": "Moving files or items between areas",
+    "avoid": "Drag-only interactions or committing before drop",
+    "defaults": "Stable drop zone, cancel on Escape or pointercancel",
+    "fallback": "Move-to menu and keyboard command"
+  },
+  {
+    "id": "reorder",
+    "name": "Drag Reordering",
+    "thai": "ลากรายการเพื่อจัดลำดับใหม่",
+    "use": "Sorting a playlist or queue",
+    "avoid": "Making scrolling compete with dragging",
+    "defaults": "Handle-only capture, 160ms sibling slide, announce final position",
+    "fallback": "Move up and down controls"
+  },
+  {
+    "id": "swipe",
+    "name": "Swipe Actions",
+    "thai": "ปัดรายการเพื่อเปิดคำสั่งที่ซ่อนอยู่",
+    "use": "Mobile list shortcuts",
+    "avoid": "Destructive swipe as sole action",
+    "defaults": "Reveal action after deliberate horizontal movement, allow cancel",
+    "fallback": "Visible action menu"
+  },
+  {
+    "id": "refresh",
+    "name": "Pull to Refresh",
+    "thai": "ดึงลงเพื่อโหลดข้อมูลใหม่",
+    "use": "Reload at top of a native feed",
+    "avoid": "Competing browser or system gestures",
+    "defaults": "Use native threshold, coalesce reloads and retain prior data",
+    "fallback": "Refresh button with status"
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber Banding",
+    "thai": "ยืดเมื่อถึงขอบแล้วดีดคืน",
+    "use": "Signaling a content boundary",
+    "avoid": "Changing document scroll behavior",
+    "defaults": "Native resistance first, cap custom pull at 16px",
+    "fallback": "Static end-of-list cue"
+  },
+  {
+    "id": "inertia",
+    "name": "Inertia / Momentum",
+    "thai": "เคลื่อนต่อด้วยความเร็วตอนปล่อย",
+    "use": "Browsing long lists or canvases",
+    "avoid": "Precise selection or motion without a brake",
+    "defaults": "Use native deceleration, interrupt immediately on new input",
+    "fallback": "Direct manipulation with paging"
+  },
+  {
+    "id": "snap",
+    "name": "Snap Points",
+    "thai": "เลื่อนไปหยุดตรงจุดที่ใกล้ที่สุด",
+    "use": "Discrete slides, sheets or picker stops",
+    "avoid": "Mandatory snapping past long content",
+    "defaults": "Prefer proximity snap, expose active stop",
+    "fallback": "Previous and next controls"
+  },
+  {
+    "id": "spring",
+    "name": "Spring Physics",
+    "thai": "จำลองมวลและแรงคืนตัวของสปริง",
+    "use": "A small element settling after release",
+    "avoid": "High-stakes confirmations and endless bouncing",
+    "defaults": "Start mass 1, stiffness 180, damping 22 in physical spring models",
+    "fallback": "Immediate settled state"
+  },
+  {
+    "id": "tracking",
+    "name": "Cursor Tracking",
+    "thai": "วัตถุเคลื่อนตามตำแหน่งตัวชี้",
+    "use": "Decorative cursor trails or inspection",
+    "avoid": "Replacing the native pointer",
+    "defaults": "One animation-frame update, 80ms visual lag, pointer-events none",
+    "fallback": "Static marker or focus highlight"
+  },
+  {
+    "id": "spotlight",
+    "name": "Spotlight Effect",
+    "thai": "ส่องแสงเฉพาะบริเวณที่ชี้",
+    "use": "Highlighting one premium material surface",
+    "avoid": "Glare behind readable text",
+    "defaults": "90px low-opacity radial highlight, 160ms fade",
+    "fallback": "Stable edge highlight"
+  },
+  {
+    "id": "tilt",
+    "name": "3D Tilt Effect",
+    "thai": "การ์ดเอียงตามตำแหน่งของตัวชี้",
+    "use": "Product card surface preview",
+    "avoid": "Forms, small controls or device motion without consent",
+    "defaults": "Limit rotation to 5°, 240ms return",
+    "fallback": "Flat image"
+  },
+  {
+    "id": "gradient",
+    "name": "Animated Gradient",
+    "thai": "ไล่เฉดสีเคลื่อนผ่านพื้นผิว",
+    "use": "Decorative brand surface",
+    "avoid": "Continuously changing text contrast",
+    "defaults": "Single 1600ms pass behind a solid content plane",
+    "fallback": "Fixed gradient"
+  },
+  {
+    "id": "liquid",
+    "name": "Liquid Morphing",
+    "thai": "เปลี่ยนเส้นโค้งคล้ายหยดของเหลว",
+    "use": "Playful state illustration",
+    "avoid": "Distorting a label or actionable shape",
+    "defaults": "Animate matched control points over 450ms",
+    "fallback": "Swap stable silhouettes"
+  },
+  {
+    "id": "elastic",
+    "name": "Elastic Button",
+    "thai": "ปุ่มยืดหยุ่นเมื่อปล่อย",
+    "use": "Playful game or media controls",
+    "avoid": "Frequent precision input",
+    "defaults": "Release from .96 to 1.03 then settle in 220ms",
+    "fallback": "Pressed fill"
+  },
+  {
+    "id": "squash",
+    "name": "Squash and Stretch",
+    "thai": "บีบและยืดเพื่อสื่อน้ำหนัก",
+    "use": "Small moving illustration",
+    "avoid": "Text distortion",
+    "defaults": "Compress one axis 5%, expand the other 5%, 180ms settle",
+    "fallback": "Static resting pose"
+  },
+  {
+    "id": "gooey",
+    "name": "Gooey Effect",
+    "thai": "รูปร่างเกาะและแยกเหมือนของเหลว",
+    "use": "Joining decorative shapes",
+    "avoid": "Blurring foreground controls",
+    "defaults": "Small local blur and contrast filter over 320ms",
+    "fallback": "Separate crisp shapes"
+  },
+  {
+    "id": "metaball",
+    "name": "Metaball Effect",
+    "thai": "วงกลมหลอมรวมเมื่อเข้าใกล้กัน",
+    "use": "Decorative linking of related items",
+    "avoid": "Heavy per-pixel mobile updates",
+    "defaults": "Two or three bounded circles, 380ms",
+    "fallback": "Simple connector line"
+  },
+  {
+    "id": "scramble",
+    "name": "Text Scramble",
+    "thai": "สุ่มตัวอักษรก่อนเผยคำจริง",
+    "use": "One brief technical brand reveal",
+    "avoid": "Thai combining marks, instructions or amounts",
+    "defaults": "One 250ms pass, keep readable accessible text stable",
+    "fallback": "Final text immediately"
+  },
+  {
+    "id": "rolling",
+    "name": "Text Rolling",
+    "thai": "เลื่อนคำใหม่แทนคำเดิม",
+    "use": "Short label change",
+    "avoid": "Layout shift with mixed scripts",
+    "defaults": "Reserve widest label, 180ms vertical offset",
+    "fallback": "Replace label"
+  },
+  {
+    "id": "kinetic",
+    "name": "Kinetic Typography",
+    "thai": "ตัวอักษรขยับตามจังหวะ",
+    "use": "Short editorial headline",
+    "avoid": "Continuous motion while reading",
+    "defaults": "One phrase per beat, 300ms entrance",
+    "fallback": "Static typographic emphasis"
+  },
+  {
+    "id": "characters",
+    "name": "Character Stagger",
+    "thai": "ทยอยแสดงตัวอักษรตามลำดับ",
+    "use": "Short brand wordmark",
+    "avoid": "Splitting Thai vowels, marks or emoji sequences",
+    "defaults": "Segment grapheme clusters, 25ms offset capped at 120ms",
+    "fallback": "Whole word shown immediately"
+  },
+  {
+    "id": "ticker",
+    "name": "Number Ticker",
+    "thai": "ตัวเลขหมุนแบบเครื่องนับ",
+    "use": "Metric update between two snapshots",
+    "avoid": "Making exact figures temporarily ambiguous",
+    "defaults": "Tabular digits, 280ms once, expose final total",
+    "fallback": "Stable number and delta"
+  },
+  {
+    "id": "underline",
+    "name": "Animated Underline",
+    "thai": "เส้นใต้ขยับไปยังเมนูที่เลือก",
+    "use": "Text navigation with active destination",
+    "avoid": "Confusion with keyboard focus",
+    "defaults": "180ms transform, set aria-current where appropriate",
+    "fallback": "Static underline"
+  },
+  {
+    "id": "indicator",
+    "name": "Sliding Indicator",
+    "thai": "ตัวบอกสถานะเลื่อนไประหว่างแท็บ",
+    "use": "Tabs or step selection",
+    "avoid": "Focus and active tab disagreement",
+    "defaults": "180ms move to selected tab bounds, handle RTL",
+    "fallback": "Static selected marker"
+  },
+  {
+    "id": "sliding-bg",
+    "name": "Sliding Background",
+    "thai": "พื้นหลังเลื่อนตามตัวเลือก",
+    "use": "Segmented control",
+    "avoid": "Low contrast during transit",
+    "defaults": "180ms transform of background layer, preserve label contrast",
+    "fallback": "Selected fill and label"
+  },
+  {
+    "id": "border",
+    "name": "Animated Border",
+    "thai": "เส้นขอบเปลี่ยนเมื่อสถานะเปลี่ยน",
+    "use": "Active drop target",
+    "avoid": "Changing actual box dimensions",
+    "defaults": "120ms color change on reserved outline",
+    "fallback": "Static contrasting outline"
+  },
+  {
+    "id": "beam",
+    "name": "Border Beam",
+    "thai": "แสงวิ่งตามขอบองค์ประกอบ",
+    "use": "Rare promotional highlight",
+    "avoid": "Repeated decorative loops or keyboard focus replacement",
+    "defaults": "One 950ms clipped perimeter sweep",
+    "fallback": "Static border"
+  },
+  {
+    "id": "shine",
+    "name": "Shine Sweep",
+    "thai": "แสงกวาดผ่านวัสดุ",
+    "use": "Product finish reveal",
+    "avoid": "Recurrent button distraction",
+    "defaults": "One subtle 600ms specular pass after interaction",
+    "fallback": "Fixed highlight"
+  },
+  {
+    "id": "glare",
+    "name": "Glare Effect",
+    "thai": "เงาสะท้อนเปลี่ยนตามมุมมอง",
+    "use": "Interactive product imagery",
+    "avoid": "Obscuring detail or requiring motion sensors",
+    "defaults": "Map pointer to gentle specular highlight, cap opacity at .14",
+    "fallback": "Static lit image"
+  },
+  {
+    "id": "preview",
+    "name": "Hover Preview",
+    "thai": "เปิดตัวอย่างเมื่อชี้เมาส์",
+    "use": "Quick inspection of links or files",
+    "avoid": "Hover-only access or covering trigger",
+    "defaults": "250ms intent delay, allow focus, traversal and Escape",
+    "fallback": "Tap or keyboard preview button"
+  },
+  {
+    "id": "expand-input",
+    "name": "Expandable Input",
+    "thai": "ช่องค้นหาขยายเมื่อเริ่มใช้งาน",
+    "use": "Compact toolbar search",
+    "avoid": "Pushing the focused target offscreen",
+    "defaults": "180ms expansion in reserved space, retain value on blur",
+    "fallback": "Full-width field"
+  },
+  {
+    "id": "float-label",
+    "name": "Floating Label",
+    "thai": "ป้ายกำกับเลื่อนขึ้นเมื่อกรอกข้อมูล",
+    "use": "Compact mobile forms",
+    "avoid": "Overlapping autofill or cutting Thai marks",
+    "defaults": "Reserve label space, 120ms transition on focus or value",
+    "fallback": "Permanent external label"
+  },
+  {
+    "id": "password",
+    "name": "Password Strength Meter",
+    "thai": "แถบแสดงความแข็งแรงรหัสผ่าน",
+    "use": "New-password creation",
+    "avoid": "Transmitting secrets for scoring, color-only signals",
+    "defaults": "Local vetted estimator, verbal feedback, update after composition",
+    "fallback": "Visible requirements"
+  },
+  {
+    "id": "copy",
+    "name": "Copy Feedback",
+    "thai": "ไอคอนคัดลอกเปลี่ยนเมื่อสำเร็จ",
+    "use": "Codes, links and snippets",
+    "avoid": "Reporting success before clipboard resolves",
+    "defaults": "Await copy, show check for 1.5s, keep keyboard focus",
+    "fallback": "Select text and show manual copy hint"
+  },
+  {
+    "id": "long-press",
+    "name": "Long Press",
+    "thai": "กดค้างเพื่อเปิดคำสั่งเสริม",
+    "use": "Native contextual actions",
+    "avoid": "Blocking system selection or hiding essential commands",
+    "defaults": "Platform hold duration, cancel on motion or release",
+    "fallback": "More menu"
+  },
+  {
+    "id": "double-tap",
+    "name": "Double Tap Interaction",
+    "thai": "แตะสองครั้งเพื่อสั่งงาน",
+    "use": "Optional media shortcut",
+    "avoid": "Blocking browser zoom or delaying primary tap",
+    "defaults": "Native timing tolerance, keep action reversible",
+    "fallback": "Explicit labeled control"
+  },
+  {
+    "id": "direct",
+    "name": "Gesture-driven Animation",
+    "thai": "ภาพขยับตามระยะนิ้วโดยตรง",
+    "use": "Sheet drag or scrubbing",
+    "avoid": "Involuntary overscroll and gesture-only control",
+    "defaults": "Track 1:1, settle on release, handle cancellation",
+    "fallback": "Named discrete controls"
+  },
+  {
+    "id": "dock",
+    "name": "Dock Magnification",
+    "thai": "ขยายไอคอนแถวที่อยู่ใกล้ตัวชี้",
+    "use": "Desktop launcher",
+    "avoid": "Moving clickable targets or label overlap",
+    "defaults": "Scale visual layer up to 1.18 over 150ms",
+    "fallback": "Fixed icons with keyboard focus"
+  },
+  {
+    "id": "intent",
+    "name": "Hover Intent",
+    "thai": "หน่วงเวลาเปิดเมนูเพื่อกันการชี้ผ่าน",
+    "use": "Nested desktop menus",
+    "avoid": "Delaying intentional click or keyboard activation",
+    "defaults": "200ms dwell for pointer only, allow diagonal traversal",
+    "fallback": "Click, focus and Escape"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor Morphing",
+    "thai": "เคอร์เซอร์เปลี่ยนตามเครื่องมือ",
+    "use": "Drag handles or drawing tools",
+    "avoid": "Replacing all native pointer affordances",
+    "defaults": "Use standard grab, grabbing or crosshair styles on target",
+    "fallback": "Visible mode label"
+  },
+  {
+    "id": "trail",
+    "name": "Cursor Trail",
+    "thai": "รอยเคลื่อนที่ตามเมาส์",
+    "use": "Decorative creative canvas",
+    "avoid": "Dense content or unbounded DOM growth",
+    "defaults": "Pool ≤6 dots, fade within 220ms, ignore pointer events",
+    "fallback": "Native cursor"
+  },
+  {
+    "id": "particle",
+    "name": "Particle Effect",
+    "thai": "อนุภาคกระจายตอบสนองการแตะ",
+    "use": "Celebration within one small region",
+    "avoid": "Continuous full-screen rendering",
+    "defaults": "12 particles, 450ms, dispose on completion",
+    "fallback": "Static accent"
+  },
+  {
+    "id": "sound",
+    "name": "Sound Feedback",
+    "thai": "เสียงตอบรับการทำงาน",
+    "use": "Opt-in sonic feedback for direct actions",
+    "avoid": "Autoplay, private details or sound-only cues",
+    "defaults": "Respect mute, use one short low-level cue after input",
+    "fallback": "Visual state and accessible text"
+  },
+  {
+    "id": "earcon",
+    "name": "Earcons",
+    "thai": "รูปแบบเสียงที่มีความหมายเฉพาะ",
+    "use": "Distinguishing recurring events for opted-in users",
+    "avoid": "Dense or indistinguishable alerts",
+    "defaults": "Keep a small consistent sound vocabulary",
+    "fallback": "Text label and icon"
+  },
+  {
+    "id": "confirm-sound",
+    "name": "Confirmation Sound",
+    "thai": "เสียงยืนยันความสำเร็จ",
+    "use": "Completed task with enabled audio",
+    "avoid": "Playing before confirmation",
+    "defaults": "Brief low-volume cue after confirmed state",
+    "fallback": "Visible confirmation"
+  },
+  {
+    "id": "error-sound",
+    "name": "Error Sound",
+    "thai": "เสียงแจ้งความผิดพลาด",
+    "use": "User-enabled exceptional failure alerts",
+    "avoid": "Per-keystroke errors or startling playback",
+    "defaults": "Single quiet tone per failed operation",
+    "fallback": "Inline description and recovery"
+  },
+  {
+    "id": "selection-haptic",
+    "name": "Selection Haptic",
+    "thai": "สั่นเบาเมื่อเลื่อนผ่านตัวเลือก",
+    "use": "Native picker detents",
+    "avoid": "Every pointer movement",
+    "defaults": "Use system selection event only when value changes",
+    "fallback": "Visible selection and value"
+  },
+  {
+    "id": "impact-haptic",
+    "name": "Impact Haptic",
+    "thai": "สั่นเพื่อจำลองแรงกระทบ",
+    "use": "Native drag snap or collision",
+    "avoid": "Repeated vibration while resting at a boundary",
+    "defaults": "One light platform impact at contact",
+    "fallback": "Highlight destination"
+  },
+  {
+    "id": "notification-haptic",
+    "name": "Notification Haptic",
+    "thai": "รูปแบบสั่นตามผลลัพธ์",
+    "use": "Relevant completed or failed native action",
+    "avoid": "Disclosing sensitive outcomes via unsolicited signals",
+    "defaults": "Use mapped system feedback once",
+    "fallback": "Status and icon"
+  },
+  {
+    "id": "intensity",
+    "name": "Haptic Intensity",
+    "thai": "ระดับความแรงของการสั่น",
+    "use": "Native platforms with intensity controls",
+    "avoid": "Assuming web vibration controls amplitude",
+    "defaults": "Start with system light preset, respect user controls",
+    "fallback": "No haptic, show state"
+  },
+  {
+    "id": "pattern",
+    "name": "Haptic Pattern",
+    "thai": "จังหวะสั่นที่แยกแยะเหตุการณ์",
+    "use": "Opted-in native alerts",
+    "avoid": "Prolonged or repeated vibration",
+    "defaults": "Prefer short system patterns and cancel stale events",
+    "fallback": "Visible notification"
+  },
+  {
+    "id": "multimodal",
+    "name": "Multimodal Feedback",
+    "thai": "ใช้ภาพ เสียง และแรงสั่นร่วมกัน",
+    "use": "Critical status with optional redundant cues",
+    "avoid": "Mandatory sound or vibration",
+    "defaults": "Confirm once with accessible text, supplement by preference",
+    "fallback": "Persistent text with recovery"
+  },
+  {
+    "id": "anticipation",
+    "name": "Anticipation",
+    "thai": "ขยับเตรียมก่อนเคลื่อนที่จริง",
+    "use": "One illustrative launch sequence",
+    "avoid": "Delaying direct manipulation",
+    "defaults": "40ms small counter-movement on illustration only",
+    "fallback": "Go directly to destination"
+  },
+  {
+    "id": "follow-through",
+    "name": "Follow Through",
+    "thai": "ส่วนรองยังเคลื่อนหลังส่วนหลักหยุด",
+    "use": "Lightweight decorative accessory",
+    "avoid": "Drifting actionable targets",
+    "defaults": "Settle detail 60ms after parent",
+    "fallback": "Static detail"
+  },
+  {
+    "id": "overlap",
+    "name": "Overlapping Action",
+    "thai": "ส่วนต่าง ๆ เคลื่อนเหลื่อมจังหวะกัน",
+    "use": "Panel and contents",
+    "avoid": "Serial blocking transitions",
+    "defaults": "Overlap entrances by half their duration",
+    "fallback": "Show complete panel"
+  },
+  {
+    "id": "secondary",
+    "name": "Secondary Motion",
+    "thai": "การเคลื่อนไหวเสริมการกระทำหลัก",
+    "use": "Icon acknowledging an already visible state",
+    "avoid": "Competing with primary feedback",
+    "defaults": "One 120ms icon change",
+    "fallback": "Update state label"
+  },
+  {
+    "id": "exaggeration",
+    "name": "Exaggeration",
+    "thai": "ขยายการเคลื่อนไหวเพื่อเน้นอารมณ์",
+    "use": "Playful illustrations",
+    "avoid": "Essential status or routine navigation",
+    "defaults": "Small overshoot once on artwork",
+    "fallback": "Static emphasis"
+  },
+  {
+    "id": "arc",
+    "name": "Arc Motion",
+    "thai": "เคลื่อนวัตถุไปตามเส้นโค้ง",
+    "use": "Adding an item to a collection",
+    "avoid": "Long motion across readable content",
+    "defaults": "Small 220ms curved icon path",
+    "fallback": "Increment collection count"
+  },
+  {
+    "id": "continuity",
+    "name": "Motion Continuity",
+    "thai": "รักษาทิศและความเร็วระหว่างการเปลี่ยนสถานะ",
+    "use": "Rapidly interrupted panels",
+    "avoid": "Restarting from a fixed origin",
+    "defaults": "Retarget current position and velocity",
+    "fallback": "Immediate latest state"
+  },
+  {
+    "id": "spatial",
+    "name": "Spatial Continuity",
+    "thai": "รักษาความสัมพันธ์ของตำแหน่งข้ามมุมมอง",
+    "use": "Returning from details",
+    "avoid": "Resetting scroll and losing selection",
+    "defaults": "Restore focus, scroll and stable item ID",
+    "fallback": "Instant restored context"
+  },
+  {
+    "id": "enter-exit",
+    "name": "Enter / Exit Motion",
+    "thai": "จังหวะเข้าและออกของวัตถุ",
+    "use": "Menus, sheets and dialogs",
+    "avoid": "Waiting on exit to release controls",
+    "defaults": "Enter 200ms ease-out, exit 150ms ease-in",
+    "fallback": "Instant lifecycle update"
+  },
+  {
+    "id": "hierarchy",
+    "name": "Motion Hierarchy",
+    "thai": "ให้จุดเด่นเคลื่อนไหวก่อนส่วนรอง",
+    "use": "Complex surface changes",
+    "avoid": "Animating everything at once",
+    "defaults": "One dominant change, supporting items fade quietly",
+    "fallback": "Static visual hierarchy"
+  },
+  {
+    "id": "interruptible",
+    "name": "Interruptible Animation",
+    "thai": "รับคำสั่งใหม่ระหว่างเคลื่อนไหว",
+    "use": "Sidebars and frequent toggles",
+    "avoid": "Queuing stale transitions",
+    "defaults": "Cancel prior completion and retarget immediately",
+    "fallback": "Set latest requested state"
+  },
+  {
+    "id": "reversible",
+    "name": "Reversible Animation",
+    "thai": "ย้อนกลับจากตำแหน่งปัจจุบัน",
+    "use": "Opening and closing the same surface",
+    "avoid": "Replaying a full entrance after a partial exit",
+    "defaults": "Reverse current timeline, scale time to remaining distance",
+    "fallback": "Switch directly"
+  },
+  {
+    "id": "velocity",
+    "name": "Velocity-based Animation",
+    "thai": "ใช้ความเร็วตอนปล่อยกำหนดการเคลื่อนต่อ",
+    "use": "Sheet dismissal or scrubbing",
+    "avoid": "Unbounded carry and accidental dismissal",
+    "defaults": "Clamp release speed and commit to legal stops",
+    "fallback": "Discrete destination controls"
+  },
+  {
+    "id": "physics",
+    "name": "Physics-based Animation",
+    "thai": "จำลองการเคลื่อนที่ตามแรงจริง",
+    "use": "Native direct manipulation",
+    "avoid": "Nonessential movement delaying confirmations",
+    "defaults": "Prefer bounded spring and platform physics",
+    "fallback": "Place at final position"
+  },
+  {
+    "id": "motion-tokens",
+    "name": "Motion Tokens",
+    "thai": "กำหนดจังหวะการเคลื่อนไหวกลางทั้งระบบ",
+    "use": "Repeated controls and navigation",
+    "avoid": "Different values for identical state changes",
+    "defaults": "Fast 100ms, standard 180ms, emphasis 280ms",
+    "fallback": "Reduced-motion token set"
+  }
+]

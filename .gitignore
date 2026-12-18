@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+node_modules/
+.venv/
+.DS_Store
+.env
+.env.*
+.qa/
+reports/
+*.zip
+design-history*.jsonl
+design.local.json

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Motion Lab — คลังตัวอย่าง Microinteractions</title>
+<meta name="description" content="ลองเล่นและปรับแต่ง Microinteraction ทั้ง 48 แบบ พร้อมคำอธิบายภาษาไทย">
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="font" href="fonts/dm.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="fonts/th.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="effects.css">
+</head>
+<body>
+<div class="mobile"><button type="button" id="menu" data-i="menu" aria-label="เมนู" aria-controls="aside" aria-expanded="false"></button><div class="brand"><img src="mark.svg" alt="">Motion Lab</div><button type="button" id="lookup" data-i="search" aria-label="ค้นหา"></button></div>
+<div id="shade"></div>
+<aside id="aside">
+ <div class="brand"><img src="mark.svg" alt="">Motion Lab</div>
+ <div class="search"><span data-i="search"></span><input type="search" placeholder="ค้นหาตัวอย่าง..." aria-label="ค้นหาตัวอย่าง" id="search"><kbd>/</kbd></div>
+ <button id="navresult" hidden></button><nav id="filters" aria-label="ตัวกรอง"></nav>
+ <div class="foot"><button id="help"><span data-i="circle-help"></span>วิธีใช้งาน</button>
+ <button id="theme" role="switch" aria-checked="false"><span data-i="moon"></span>โหมดมืด<i></i></button></div>
+</aside>
+<main>
+ <header>
+  <div><div class="title"><h1>Microinteractions</h1><span id="count"></span></div>
+  <p id="subtitle">ลองเล่นและปรับแต่งการตอบสนองของ UI ได้แบบเรียลไทม์</p></div>
+  <div class="toolbar">
+   <label class="speed"><span data-i="gauge"></span><span id="rateLabel">1×</span><span data-i="chevron-down"></span><select aria-label="ความเร็วในการเล่น" id="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+   <button id="random" class="primary"><span data-i="dices"></span>สุ่มตัวอย่าง</button>
+  </div>
+ </header>
+ <div class="query" hidden><span></span><button data-i="x" aria-label="ล้างคำค้น"></button></div>
+ <section id="grid" aria-label="ตัวอย่าง"></section>
+ <button id="top" aria-label="กลับขึ้นด้านบน" data-i="chevron-up" hidden></button>
+</main>
+<dialog id="details" aria-labelledby="detailTitle"></dialog>
+<script src="icons.js"></script><script src="catalog.js"></script><script src="demo.js"></script><script src="app.js"></script>
+</body></html>

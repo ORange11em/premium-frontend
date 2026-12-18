@@ -1,0 +1,1154 @@
+{
+  "palettes": {
+    "marine": "#175F92",
+    "pine": "#14634F",
+    "clay": "#A34828",
+    "plum": "#883F68",
+    "ink": "#273653",
+    "indigo": "#4645B5",
+    "ochre": "#87560F",
+    "coral": "#B93346",
+    "lagoon": "#006774",
+    "orchid": "#7642AB",
+    "leaf": "#3D7029",
+    "cobalt": "#2453CE"
+  },
+  "styles": {
+    "swiss": {
+      "type": "grotesk",
+      "radius": 4,
+      "motion": "snappy",
+      "material": "solid",
+      "depth": "flat",
+      "icons": "outline",
+      "visual": "Precise baseline grid. Anchor the reading order in consequential numerals.",
+      "palettes": [
+        "ink",
+        "cobalt",
+        "coral"
+      ],
+      "moods": [
+        "neutral",
+        "precise"
+      ],
+      "content": [
+        "data",
+        "text",
+        "mixed"
+      ],
+      "audiences": [
+        "general",
+        "expert",
+        "older"
+      ],
+      "density": [
+        "compact",
+        "balanced"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "windows",
+        "macos",
+        "cross-platform"
+      ]
+    },
+    "editorial": {
+      "type": "serif",
+      "radius": 2,
+      "motion": "gentle",
+      "material": "paper",
+      "depth": "flat",
+      "icons": "fine-line",
+      "visual": "Vary headline and image scale. Keep a continuous reading column.",
+      "palettes": [
+        "plum",
+        "ink",
+        "clay"
+      ],
+      "moods": [
+        "warm",
+        "calm",
+        "exclusive"
+      ],
+      "content": [
+        "text",
+        "photos"
+      ],
+      "audiences": [
+        "general",
+        "older",
+        "expert"
+      ],
+      "density": [
+        "balanced",
+        "spacious"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "windows",
+        "macos",
+        "cross-platform"
+      ]
+    },
+    "luxury": {
+      "type": "serif",
+      "radius": 6,
+      "motion": "gentle",
+      "material": "matte",
+      "depth": "restrained",
+      "icons": "fine-line",
+      "visual": "Light the subject at a grazing angle. Align controls with the crop.",
+      "palettes": [
+        "pine",
+        "ochre",
+        "plum"
+      ],
+      "moods": [
+        "exclusive",
+        "warm"
+      ],
+      "content": [
+        "photos",
+        "objects"
+      ],
+      "audiences": [
+        "general",
+        "expert"
+      ],
+      "density": [
+        "spacious",
+        "balanced"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ]
+    },
+    "organic": {
+      "type": "humanist",
+      "radius": 16,
+      "motion": "gentle",
+      "material": "paper",
+      "depth": "restrained",
+      "icons": "rounded",
+      "visual": "Humanist type. Use route or ingredient shapes from the content itself.",
+      "palettes": [
+        "leaf",
+        "pine",
+        "lagoon"
+      ],
+      "moods": [
+        "warm",
+        "calm",
+        "friendly"
+      ],
+      "content": [
+        "photos",
+        "mixed",
+        "text"
+      ],
+      "audiences": [
+        "older",
+        "general",
+        "youth"
+      ],
+      "density": [
+        "spacious",
+        "balanced"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "windows",
+        "macos",
+        "cross-platform"
+      ]
+    },
+    "technical": {
+      "type": "mono",
+      "radius": 4,
+      "motion": "snappy",
+      "material": "solid",
+      "depth": "layered",
+      "icons": "outline",
+      "visual": "Lead with a working surface. Reserve monospace for values and code.",
+      "palettes": [
+        "cobalt",
+        "lagoon",
+        "indigo"
+      ],
+      "moods": [
+        "precise",
+        "neutral"
+      ],
+      "content": [
+        "text",
+        "data",
+        "objects"
+      ],
+      "audiences": [
+        "expert"
+      ],
+      "density": [
+        "compact",
+        "balanced"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web",
+        "cross-platform"
+      ]
+    },
+    "playful": {
+      "type": "rounded",
+      "radius": 20,
+      "motion": "elastic",
+      "material": "matte",
+      "depth": "layered",
+      "icons": "solid",
+      "visual": "Communicate progress using expressive custom shapes and direct verbs.",
+      "palettes": [
+        "orchid",
+        "coral",
+        "cobalt"
+      ],
+      "moods": [
+        "friendly",
+        "bold"
+      ],
+      "content": [
+        "mixed",
+        "objects",
+        "photos"
+      ],
+      "audiences": [
+        "youth",
+        "general"
+      ],
+      "density": [
+        "balanced",
+        "spacious"
+      ],
+      "platforms": [
+        "ios",
+        "android",
+        "web",
+        "cross-platform"
+      ]
+    },
+    "cinematic": {
+      "type": "geometric",
+      "radius": 8,
+      "motion": "cinematic",
+      "material": "tinted",
+      "depth": "layered",
+      "icons": "outline",
+      "visual": "One scene with legible negative space. Keep captions outside busy crops.",
+      "palettes": [
+        "clay",
+        "indigo",
+        "plum"
+      ],
+      "moods": [
+        "exclusive",
+        "bold"
+      ],
+      "content": [
+        "photos",
+        "objects"
+      ],
+      "audiences": [
+        "general",
+        "youth"
+      ],
+      "density": [
+        "spacious",
+        "balanced"
+      ],
+      "platforms": [
+        "ios",
+        "android",
+        "web"
+      ]
+    },
+    "minimal": {
+      "type": "humanist",
+      "radius": 8,
+      "motion": "subtle",
+      "material": "solid",
+      "depth": "flat",
+      "icons": "outline",
+      "visual": "Prioritize a single uninterrupted task and a readable measure.",
+      "palettes": [
+        "ink",
+        "pine",
+        "marine"
+      ],
+      "moods": [
+        "calm",
+        "neutral"
+      ],
+      "content": [
+        "text",
+        "mixed",
+        "data"
+      ],
+      "audiences": [
+        "general",
+        "older",
+        "expert"
+      ],
+      "density": [
+        "balanced",
+        "spacious"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "windows",
+        "macos",
+        "cross-platform"
+      ]
+    },
+    "industrial": {
+      "type": "grotesk",
+      "radius": 3,
+      "motion": "snappy",
+      "material": "solid",
+      "depth": "restrained",
+      "icons": "solid",
+      "visual": "Separate machine state and controls. Align scales and units.",
+      "palettes": [
+        "ochre",
+        "ink",
+        "marine"
+      ],
+      "moods": [
+        "precise",
+        "bold"
+      ],
+      "content": [
+        "objects",
+        "data"
+      ],
+      "audiences": [
+        "expert",
+        "general"
+      ],
+      "density": [
+        "compact",
+        "balanced"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web",
+        "cross-platform"
+      ]
+    },
+    "expressive": {
+      "type": "grotesk",
+      "radius": 0,
+      "motion": "elastic",
+      "material": "paper",
+      "depth": "flat",
+      "icons": "solid",
+      "visual": "Bold poster typography and deliberate asymmetry around one subject.",
+      "palettes": [
+        "coral",
+        "orchid",
+        "cobalt"
+      ],
+      "moods": [
+        "bold",
+        "friendly"
+      ],
+      "content": [
+        "photos",
+        "mixed"
+      ],
+      "audiences": [
+        "youth",
+        "general"
+      ],
+      "density": [
+        "balanced",
+        "spacious"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android"
+      ]
+    },
+    "saas": {
+      "type": "geometric",
+      "radius": 10,
+      "motion": "snappy",
+      "material": "solid",
+      "depth": "restrained",
+      "icons": "outline",
+      "visual": "Keep work visible during filtering. Place actions next to affected data.",
+      "palettes": [
+        "marine",
+        "indigo",
+        "pine"
+      ],
+      "moods": [
+        "precise",
+        "friendly",
+        "neutral"
+      ],
+      "content": [
+        "mixed",
+        "data",
+        "text"
+      ],
+      "audiences": [
+        "general",
+        "expert"
+      ],
+      "density": [
+        "compact",
+        "balanced"
+      ],
+      "platforms": [
+        "web",
+        "ios",
+        "android",
+        "windows",
+        "macos",
+        "cross-platform"
+      ]
+    },
+    "spatial": {
+      "type": "geometric",
+      "radius": 12,
+      "motion": "gentle",
+      "material": "tinted",
+      "depth": "layered",
+      "icons": "duotone",
+      "visual": "Anchor contextual tools to selected objects. Keep the canvas visible.",
+      "palettes": [
+        "indigo",
+        "ink",
+        "lagoon"
+      ],
+      "moods": [
+        "precise",
+        "bold"
+      ],
+      "content": [
+        "objects",
+        "photos",
+        "mixed"
+      ],
+      "audiences": [
+        "expert",
+        "general"
+      ],
+      "density": [
+        "balanced",
+        "compact"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web",
+        "cross-platform"
+      ]
+    }
+  },
+  "goals": {
+    "analyze": {
+      "layout": "dashboard",
+      "density": "compact",
+      "styles": [
+        "swiss",
+        "technical",
+        "saas"
+      ],
+      "structures": [
+        "aligned comparison table with attached trend",
+        "time series above a drill-down ledger"
+      ],
+      "details": [
+        "linked data cursor and totals",
+        "difference column with units"
+      ],
+      "narrow": "Prioritize period, metric and outlier. Offer a table view."
+    },
+    "reserve": {
+      "layout": "booking",
+      "density": "balanced",
+      "styles": [
+        "luxury",
+        "swiss",
+        "organic",
+        "minimal"
+      ],
+      "structures": [
+        "date rail beside availability",
+        "offer-first spread with summary dock"
+      ],
+      "details": [
+        "linked date and price preview",
+        "visible cancellation deadline"
+      ],
+      "narrow": "Preserve dates and full cost above the final action."
+    },
+    "shop": {
+      "layout": "ecommerce",
+      "density": "spacious",
+      "styles": [
+        "editorial",
+        "luxury",
+        "playful",
+        "expressive"
+      ],
+      "structures": [
+        "curated lead image with product index",
+        "comparison list with persistent filter summary"
+      ],
+      "details": [
+        "variant-specific product zoom",
+        "side-by-side material swatches"
+      ],
+      "narrow": "Keep variant, price and stock visible without covering photos."
+    },
+    "present": {
+      "layout": "landing",
+      "density": "spacious",
+      "styles": [
+        "cinematic",
+        "luxury",
+        "expressive",
+        "editorial"
+      ],
+      "structures": [
+        "split composition anchored by one subject",
+        "full-bleed scene with a quiet caption band"
+      ],
+      "details": [
+        "detail crop tied to a product attribute",
+        "interactive specimen with a still fallback"
+      ],
+      "narrow": "Protect the focal crop and bring the action before secondary content."
+    },
+    "read": {
+      "layout": "editorial",
+      "density": "spacious",
+      "styles": [
+        "editorial",
+        "minimal",
+        "swiss"
+      ],
+      "structures": [
+        "narrow measure with marginal notes",
+        "continuous column with image interludes"
+      ],
+      "details": [
+        "reading position with section labels",
+        "anchored definitions"
+      ],
+      "narrow": "Move notes into the reading order and retain section context."
+    },
+    "work": {
+      "layout": "workspace",
+      "density": "compact",
+      "styles": [
+        "industrial",
+        "technical",
+        "spatial",
+        "saas"
+      ],
+      "structures": [
+        "resizable list and inspector",
+        "primary canvas with contextual tools"
+      ],
+      "details": [
+        "keyboard preview with focus return",
+        "selection-linked inspector"
+      ],
+      "narrow": "Use drill-down and preserve selection and scroll on return."
+    },
+    "organize": {
+      "layout": "workspace",
+      "density": "balanced",
+      "styles": [
+        "saas",
+        "swiss",
+        "minimal",
+        "industrial"
+      ],
+      "structures": [
+        "ordered queue with action rail",
+        "status lanes with detail pane"
+      ],
+      "details": [
+        "reversible bulk edit",
+        "priority sort with stable focus"
+      ],
+      "narrow": "Promote the next due item. Supply single-item alternatives to bulk controls."
+    },
+    "chat": {
+      "layout": "chat",
+      "density": "balanced",
+      "styles": [
+        "minimal",
+        "saas",
+        "playful"
+      ],
+      "structures": [
+        "conversation with collapsible thread index",
+        "focused transcript with inline references"
+      ],
+      "details": [
+        "interruptible reply and retry",
+        "return to exact cited passage"
+      ],
+      "narrow": "Keep the composer above the keyboard and preserve scroll intent."
+    },
+    "onboard": {
+      "layout": "onboarding",
+      "density": "spacious",
+      "styles": [
+        "organic",
+        "playful",
+        "minimal"
+      ],
+      "structures": [
+        "one decision per step",
+        "example-led editable preview"
+      ],
+      "details": [
+        "resumable progress",
+        "preview of outcome before committing"
+      ],
+      "narrow": "Present one reversible step and retain input."
+    },
+    "configure": {
+      "layout": "settings",
+      "density": "balanced",
+      "styles": [
+        "minimal",
+        "saas",
+        "technical"
+      ],
+      "structures": [
+        "grouped form with local save state",
+        "preference list and detail view"
+      ],
+      "details": [
+        "live preview with reset",
+        "scope label on every consequential setting"
+      ],
+      "narrow": "Separate destructive actions. Keep dirty values on failure."
+    },
+    "access": {
+      "layout": "auth",
+      "density": "balanced",
+      "styles": [
+        "minimal",
+        "swiss",
+        "saas"
+      ],
+      "structures": [
+        "single form with recovery inline",
+        "account chooser followed by verification"
+      ],
+      "details": [
+        "password visibility with stable focus",
+        "accessible pasteable code field"
+      ],
+      "narrow": "Allow autofill and paste. Keep the recovery action visible."
+    },
+    "play": {
+      "layout": "workspace",
+      "density": "balanced",
+      "styles": [
+        "cinematic",
+        "spatial",
+        "expressive",
+        "playful"
+      ],
+      "structures": [
+        "artwork-led stage with queue below",
+        "queue next to transport and waveform"
+      ],
+      "details": [
+        "scrubbing with time preview",
+        "collapsible queue that preserves playback"
+      ],
+      "narrow": "Provide labeled transport controls and a seek alternative."
+    },
+    "track": {
+      "layout": "dashboard",
+      "density": "balanced",
+      "styles": [
+        "organic",
+        "playful",
+        "swiss"
+      ],
+      "structures": [
+        "today-first timeline with weekly context",
+        "progress chart followed by activity history"
+      ],
+      "details": [
+        "goal progress with text equivalents",
+        "milestone summary tied to activity"
+      ],
+      "narrow": "Keep the current value and next action visible at enlarged sizes."
+    }
+  },
+  "products": {
+    "banking": {
+      "goal": "analyze",
+      "content": "data",
+      "mood": "precise",
+      "styles": [
+        "swiss",
+        "minimal",
+        "saas"
+      ],
+      "critical": true,
+      "treatment": {
+        "structures": [
+          "account balances beside reconciled activity",
+          "chronological ledger with clear payees"
+        ],
+        "details": [
+          "pending vs posted separation",
+          "inline receipt with reference and status"
+        ],
+        "narrow": "Retain account context, sign and currency. Reconcile any uncertain payment before retry."
+      }
+    },
+    "finance": {
+      "goal": "analyze",
+      "content": "data",
+      "mood": "calm",
+      "styles": [
+        "swiss",
+        "editorial",
+        "minimal"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "cash-flow timeline with an annotated ledger",
+          "comparison ledger with a period summary"
+        ],
+        "details": [
+          "category-to-transaction drill-down",
+          "comparison against the same period"
+        ],
+        "narrow": "Keep the currency, period and balance together."
+      }
+    },
+    "hotel": {
+      "goal": "reserve",
+      "content": "photos",
+      "mood": "exclusive",
+      "styles": [
+        "luxury",
+        "organic",
+        "cinematic"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "room-first photo spread beside availability",
+          "stay dates followed by a room comparison"
+        ],
+        "details": [
+          "room detail crop linked to occupancy",
+          "full stay total and cancellation deadline"
+        ],
+        "narrow": "Keep dates, guests and final total visible before booking."
+      }
+    },
+    "travel": {
+      "goal": "reserve",
+      "content": "mixed",
+      "mood": "calm",
+      "styles": [
+        "organic",
+        "swiss",
+        "editorial"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "aligned departures beside journey details",
+          "route line connecting selectable stops"
+        ],
+        "details": [
+          "transfer and walking time markers",
+          "local time-zone annotation per segment"
+        ],
+        "narrow": "Lead with departure, transfer risk and total time."
+      }
+    },
+    "clinic": {
+      "goal": "reserve",
+      "content": "text",
+      "mood": "calm",
+      "styles": [
+        "minimal",
+        "swiss",
+        "saas"
+      ],
+      "critical": true,
+      "treatment": {
+        "structures": [
+          "appointment slots grouped by date and clinician",
+          "service choice followed by next available times"
+        ],
+        "details": [
+          "next available visit with location",
+          "editable appointment recap before confirmation"
+        ],
+        "narrow": "Keep date, clinic and clinician visible. Retain entries after failure and prevent duplicate bookings."
+      }
+    },
+    "health": {
+      "goal": "organize",
+      "content": "data",
+      "mood": "precise",
+      "styles": [
+        "swiss",
+        "minimal",
+        "saas"
+      ],
+      "critical": true,
+      "treatment": {
+        "structures": [
+          "priority queue beside the selected encounter",
+          "chronological handover with a review pane"
+        ],
+        "details": [
+          "unresolved task with owner and due time",
+          "review checkpoint with record identity"
+        ],
+        "narrow": "Keep the selected record unambiguous. Never represent an unknown outcome as completed."
+      }
+    },
+    "fitness": {
+      "goal": "track",
+      "content": "mixed",
+      "mood": "friendly",
+      "styles": [
+        "organic",
+        "playful",
+        "swiss"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "today's workout above a weekly timeline",
+          "progress chart with accessible session history"
+        ],
+        "details": [
+          "personal milestone with rest context",
+          "text summary of remaining repetitions"
+        ],
+        "narrow": "Prioritize the current set and a large pause control."
+      }
+    },
+    "chat": {
+      "goal": "chat",
+      "content": "text",
+      "mood": "calm",
+      "styles": [
+        "minimal",
+        "saas",
+        "technical"
+      ],
+      "critical": false
+    },
+    "developer": {
+      "goal": "work",
+      "content": "text",
+      "mood": "precise",
+      "styles": [
+        "technical",
+        "industrial",
+        "swiss"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "editor beside the selected diagnostic",
+          "trace timeline above a filterable log"
+        ],
+        "details": [
+          "source jump with restored scroll",
+          "copyable diagnostic with line and column"
+        ],
+        "narrow": "Keep the selected line and severity visible during navigation."
+      }
+    },
+    "music": {
+      "goal": "play",
+      "content": "objects",
+      "mood": "bold",
+      "styles": [
+        "cinematic",
+        "spatial",
+        "playful"
+      ],
+      "critical": false
+    },
+    "fashion": {
+      "goal": "shop",
+      "content": "photos",
+      "mood": "exclusive",
+      "styles": [
+        "editorial",
+        "luxury",
+        "expressive"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "collection imagery with a compact item index",
+          "shoppable lookbook beside garment details"
+        ],
+        "details": [
+          "fabric detail crop matched to variant",
+          "fit comparison against stated measurements"
+        ],
+        "narrow": "Keep selected size, availability and price in context."
+      }
+    },
+    "ecommerce": {
+      "goal": "shop",
+      "content": "mixed",
+      "mood": "friendly",
+      "styles": [
+        "saas",
+        "editorial",
+        "playful"
+      ],
+      "critical": false
+    },
+    "files": {
+      "goal": "work",
+      "content": "objects",
+      "mood": "precise",
+      "styles": [
+        "technical",
+        "saas",
+        "spatial"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "folder tree beside sortable file rows",
+          "file list beside a collapsible preview"
+        ],
+        "details": [
+          "quick preview with focus return",
+          "inline rename retaining extension"
+        ],
+        "narrow": "Preserve current path, selection and undo."
+      }
+    },
+    "civic": {
+      "goal": "read",
+      "content": "text",
+      "mood": "neutral",
+      "styles": [
+        "swiss",
+        "minimal",
+        "editorial"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "topic index followed by guided service steps",
+          "question-led service page with cost and eligibility"
+        ],
+        "details": [
+          "plain-language eligibility check",
+          "printable next-step summary"
+        ],
+        "narrow": "Expose alternate support and preserve reading order."
+      }
+    },
+    "portfolio": {
+      "goal": "present",
+      "content": "photos",
+      "mood": "bold",
+      "styles": [
+        "expressive",
+        "editorial",
+        "cinematic"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "case study opener with a project index",
+          "project sequence with annotated detail crops"
+        ],
+        "details": [
+          "process-to-outcome comparison",
+          "working prototype with still fallback"
+        ],
+        "narrow": "Lead with one credible outcome and the creator's role."
+      }
+    },
+    "productivity": {
+      "goal": "organize",
+      "content": "mixed",
+      "mood": "neutral",
+      "styles": [
+        "saas",
+        "minimal",
+        "technical"
+      ],
+      "critical": false
+    },
+    "dashboard": {
+      "goal": "analyze",
+      "content": "data",
+      "mood": "precise",
+      "styles": [
+        "technical",
+        "swiss",
+        "industrial"
+      ],
+      "critical": false
+    },
+    "studio": {
+      "goal": "work",
+      "content": "objects",
+      "mood": "bold",
+      "styles": [
+        "spatial",
+        "technical",
+        "industrial"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "transform canvas with contextual inspector",
+          "layer stack next to centered artboard"
+        ],
+        "details": [
+          "live object preview with keyboard nudging",
+          "non-destructive before and after view"
+        ],
+        "narrow": "Keep object selection, undo and accessible adjustment controls."
+      }
+    },
+    "writing": {
+      "goal": "read",
+      "content": "text",
+      "mood": "calm",
+      "styles": [
+        "editorial",
+        "minimal",
+        "swiss"
+      ],
+      "critical": false
+    },
+    "learning": {
+      "goal": "onboard",
+      "content": "mixed",
+      "mood": "friendly",
+      "styles": [
+        "playful",
+        "organic",
+        "minimal"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "worked example beside a first exercise",
+          "one short practice task per step"
+        ],
+        "details": [
+          "hint that preserves partial work",
+          "explanation attached to a chosen answer"
+        ],
+        "narrow": "Keep the current question and the user's answer together."
+      }
+    },
+    "wellness": {
+      "goal": "track",
+      "content": "mixed",
+      "mood": "calm",
+      "styles": [
+        "organic",
+        "minimal",
+        "playful"
+      ],
+      "critical": false,
+      "treatment": {
+        "structures": [
+          "check-in history with a gentle trend",
+          "daily reflection beside an activity timeline"
+        ],
+        "details": [
+          "private reflection attached to a day",
+          "trend label with a plain-language explanation"
+        ],
+        "narrow": "Separate private input from summary. Keep skipping a check-in possible."
+      }
+    },
+    "social": {
+      "goal": "chat",
+      "content": "mixed",
+      "mood": "friendly",
+      "styles": [
+        "playful",
+        "expressive",
+        "saas"
+      ],
+      "critical": false
+    },
+    "marketing": {
+      "goal": "present",
+      "content": "photos",
+      "mood": "bold",
+      "styles": [
+        "cinematic",
+        "editorial",
+        "expressive"
+      ],
+      "critical": false
+    },
+    "operations": {
+      "goal": "organize",
+      "content": "data",
+      "mood": "precise",
+      "styles": [
+        "industrial",
+        "swiss",
+        "saas"
+      ],
+      "critical": false
+    },
+    "generic": {
+      "goal": "configure",
+      "content": "mixed",
+      "mood": "neutral",
+      "styles": [
+        "minimal",
+        "saas",
+        "swiss"
+      ],
+      "critical": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Synthetic regression</title>
+<style>
+  body { margin:0; background:#fff }
+  h1 { margin:0; width:580px; color:#ccc; font-size:18px }
+  p { width:48px; white-space:nowrap; overflow:hidden }
+  button { width:16px; height:16px; padding:0; border:0 }
+  aside { position:relative; width:100px; height:44px }
+  aside button, aside span { position:absolute; inset:0; width:100px; height:44px }
+  aside span { z-index:1; background:#ccc }
+</style>
+<h1>INTERNAL-REPORT-TEXT</h1>
+<p>Truncation that obscures the full name</p>
+<button></button>
+<button aria-hidden="true">X</button>
+<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='12'%20height='12'/%3E">
+<aside><button type="button">Save</button><span></span></aside>
+<script>
+  console.error('INTERNAL-CONSOLE-TEXT');
+  fetch('/write', {method:'POST', body:'synthetic'}).catch(() => {});
+  fetch('/bounce').catch(() => {});
+  throw new Error('INTERNAL-EXCEPTION-TEXT');
+</script>
+</html>
