@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="324" viewBox="0 0 1128 324" role="img" aria-labelledby="title desc">
+  <title id="title">Linear, ease-out and spring motion</title>
+  <desc id="desc">Three synchronized progress curves and sliders. Linear moves steadily, ease-out slows near the end, and the spring overshoots before settling.</desc>
+  <style>
+    .bg{fill:#f8f7f3}
+    .ink{fill:#171715;stroke:#f8f7f3}
+    .name{fill:#181815;font:bold 33px Arial,Helvetica,sans-serif;letter-spacing:-1.1px}
+    .rule,.guide{stroke:#c7c7c1;fill:none}
+    .guide{stroke-dasharray:4 6}
+    @media(prefers-color-scheme:dark){
+      .bg{fill:#171715}
+      .name{fill:#f8f7f3}
+      .ink{fill:#f8f7f3;stroke:#171715}
+      .rule,.guide{stroke:#52524d}
+    }
+    .move{animation-duration:1.16s;animation-direction:alternate;animation-timing-function:linear;animation-iteration-count:4}
+    @keyframes p0 {
+      0% {transform:translate(0px,0px)}
+      2% {transform:translate(5.5px,-2.3px)}
+      4% {transform:translate(11px,-4.6px)}
+      6% {transform:translate(16.6px,-6.8px)}
+      8% {transform:translate(22.1px,-9.1px)}
+      10% {transform:translate(27.6px,-11.4px)}
+      12% {transform:translate(33.1px,-13.7px)}
+      14% {transform:translate(38.6px,-16px)}
+      16% {transform:translate(44.2px,-18.2px)}
+      18% {transform:translate(49.7px,-20.5px)}
+      20% {transform:translate(55.2px,-22.8px)}
+      22% {transform:translate(60.7px,-25.1px)}
+      24% {transform:translate(66.2px,-27.4px)}
+      26% {transform:translate(71.8px,-29.6px)}
+      28% {transform:translate(77.3px,-31.9px)}
+      30% {transform:translate(82.8px,-34.2px)}
+      32% {transform:translate(88.3px,-36.5px)}
+      34% {transform:translate(93.8px,-38.8px)}
+      36% {transform:translate(99.4px,-41px)}
+      38% {transform:translate(104.9px,-43.3px)}
+      40% {transform:translate(110.4px,-45.6px)}
+      42% {transform:translate(115.9px,-47.9px)}
+      44% {transform:translate(121.4px,-50.2px)}
+      46% {transform:translate(127px,-52.4px)}
+      48% {transform:translate(132.5px,-54.7px)}
+      50% {transform:translate(138px,-57px)}
+      52% {transform:translate(143.5px,-59.3px)}
+      54% {transform:translate(149px,-61.6px)}
+      56% {transform:translate(154.6px,-63.8px)}
+      58% {transform:translate(160.1px,-66.1px)}
+      60% {transform:translate(165.6px,-68.4px)}
+      62% {transform:translate(171.1px,-70.7px)}
+      64% {transform:translate(176.6px,-73px)}
+      66% {transform:translate(182.2px,-75.2px)}
+      68% {transform:translate(187.7px,-77.5px)}
+      70% {transform:translate(193.2px,-79.8px)}
+      72% {transform:translate(198.7px,-82.1px)}
+      74% {transform:translate(204.2px,-84.4px)}
+      76% {transform:translate(209.8px,-86.6px)}
+      78% {transform:translate(215.3px,-88.9px)}
+      80% {transform:translate(220.8px,-91.2px)}
+      82% {transform:translate(226.3px,-93.5px)}
+      84% {transform:translate(231.8px,-95.8px)}
+      86% {transform:translate(237.4px,-98px)}
+      88% {transform:translate(242.9px,-100.3px)}
+      90% {transform:translate(248.4px,-102.6px)}
+      92% {transform:translate(253.9px,-104.9px)}
+      94% {transform:translate(259.4px,-107.2px)}
+      96% {transform:translate(265px,-109.4px)}
+      98% {transform:translate(270.5px,-111.7px)}
+      100% {transform:translate(276px,-114px)}
+    }
+    @keyframes rail0 {
+      0% {transform:translateX(0px)}
+      2% {transform:translateX(4.6px)}
+      4% {transform:translateX(9.2px)}
+      6% {transform:translateX(13.6px)}
+      8% {transform:translateX(18.2px)}
+      10% {transform:translateX(22.8px)}
+      12% {transform:translateX(27.4px)}
+      14% {transform:translateX(32px)}
+      16% {transform:translateX(36.4px)}
+      18% {transform:translateX(41px)}
+      20% {transform:translateX(45.6px)}
+      22% {transform:translateX(50.2px)}
+      24% {transform:translateX(54.8px)}
+      26% {transform:translateX(59.2px)}
+      28% {transform:translateX(63.8px)}
+      30% {transform:translateX(68.4px)}
+      32% {transform:translateX(73px)}
+      34% {transform:translateX(77.6px)}
+      36% {transform:translateX(82px)}
+      38% {transform:translateX(86.6px)}
+      40% {transform:translateX(91.2px)}
+      42% {transform:translateX(95.8px)}
+      44% {transform:translateX(100.4px)}
+      46% {transform:translateX(104.8px)}
+      48% {transform:translateX(109.4px)}
+      50% {transform:translateX(114px)}
+      52% {transform:translateX(118.6px)}
+      54% {transform:translateX(123.2px)}
+      56% {transform:translateX(127.6px)}
+      58% {transform:translateX(132.2px)}
+      60% {transform:translateX(136.8px)}
+      62% {transform:translateX(141.4px)}
+      64% {transform:translateX(146px)}
+      66% {transform:translateX(150.4px)}
+      68% {transform:translateX(155px)}
+      70% {transform:translateX(159.6px)}
+      72% {transform:translateX(164.2px)}
+      74% {transform:translateX(168.8px)}
+      76% {transform:translateX(173.2px)}
+      78% {transform:translateX(177.8px)}
+      80% {transform:translateX(182.4px)}
+      82% {transform:translateX(187px)}
+      84% {transform:translateX(191.6px)}
+      86% {transform:translateX(196px)}
+      88% {transform:translateX(200.6px)}
+      90% {transform:translateX(205.2px)}
+      92% {transform:translateX(209.8px)}
+      94% {transform:translateX(214.4px)}
+      96% {transform:translateX(218.8px)}
+      98% {transform:translateX(223.4px)}
+      100% {transform:translateX(228px)}
+    }
+    .p0{animation-name:p0}
+    .rail0{animation-name:rail0}
+    @keyframes p1 {
+      0% {transform:translate(0px,0px)}
+      2% {transform:translate(5.5px,-6.7px)}
+      4% {transform:translate(11px,-13.1px)}
+      6% {transform:translate(16.6px,-19.3px)}
+      8% {transform:translate(22.1px,-25.2px)}
+      10% {transform:translate(27.6px,-30.9px)}
+      12% {transform:translate(33.1px,-36.3px)}
+      14% {transform:translate(38.6px,-41.5px)}
+      16% {transform:translate(44.2px,-46.4px)}
+      18% {transform:translate(49.7px,-51.1px)}
+      20% {transform:translate(55.2px,-55.6px)}
+      22% {transform:translate(60.7px,-59.9px)}
+      24% {transform:translate(66.2px,-64px)}
+      26% {transform:translate(71.8px,-67.8px)}
+      28% {transform:translate(77.3px,-71.4px)}
+      30% {transform:translate(82.8px,-74.9px)}
+      32% {transform:translate(88.3px,-78.2px)}
+      34% {transform:translate(93.8px,-81.2px)}
+      36% {transform:translate(99.4px,-84.1px)}
+      38% {transform:translate(104.9px,-86.8px)}
+      40% {transform:translate(110.4px,-89.4px)}
+      42% {transform:translate(115.9px,-91.8px)}
+      44% {transform:translate(121.4px,-94px)}
+      46% {transform:translate(127px,-96px)}
+      48% {transform:translate(132.5px,-98px)}
+      50% {transform:translate(138px,-99.7px)}
+      52% {transform:translate(143.5px,-101.4px)}
+      54% {transform:translate(149px,-102.9px)}
+      56% {transform:translate(154.6px,-104.3px)}
+      58% {transform:translate(160.1px,-105.6px)}
+      60% {transform:translate(165.6px,-106.7px)}
+      62% {transform:translate(171.1px,-107.7px)}
+      64% {transform:translate(176.6px,-108.7px)}
+      66% {transform:translate(182.2px,-109.5px)}
+      68% {transform:translate(187.7px,-110.3px)}
+      70% {transform:translate(193.2px,-110.9px)}
+      72% {transform:translate(198.7px,-111.5px)}
+      74% {transform:translate(204.2px,-112px)}
+      76% {transform:translate(209.8px,-112.4px)}
+      78% {transform:translate(215.3px,-112.8px)}
+      80% {transform:translate(220.8px,-113.1px)}
+      82% {transform:translate(226.3px,-113.3px)}
+      84% {transform:translate(231.8px,-113.5px)}
+      86% {transform:translate(237.4px,-113.7px)}
+      88% {transform:translate(242.9px,-113.8px)}
+      90% {transform:translate(248.4px,-113.9px)}
+      92% {transform:translate(253.9px,-113.9px)}
+      94% {transform:translate(259.4px,-114px)}
+      96% {transform:translate(265px,-114px)}
+      98% {transform:translate(270.5px,-114px)}
+      100% {transform:translate(276px,-114px)}
+    }
+    @keyframes rail1 {
+      0% {transform:translateX(0px)}
+      2% {transform:translateX(13.4px)}
+      4% {transform:translateX(26.2px)}
+      6% {transform:translateX(38.6px)}
+      8% {transform:translateX(50.4px)}
+      10% {transform:translateX(61.8px)}
+      12% {transform:translateX(72.6px)}
+      14% {transform:translateX(83px)}
+      16% {transform:translateX(92.8px)}
+      18% {transform:translateX(102.2px)}
+      20% {transform:translateX(111.2px)}
+      22% {transform:translateX(119.8px)}
+      24% {transform:translateX(128px)}
+      26% {transform:translateX(135.6px)}
+      28% {transform:translateX(142.8px)}
+      30% {transform:translateX(149.8px)}
+      32% {transform:translateX(156.4px)}
+      34% {transform:translateX(162.4px)}
+      36% {transform:translateX(168.2px)}
+      38% {transform:translateX(173.6px)}
+      40% {transform:translateX(178.8px)}
+      42% {transform:translateX(183.6px)}
+      44% {transform:translateX(188px)}
+      46% {transform:translateX(192px)}
+      48% {transform:translateX(196px)}
+      50% {transform:translateX(199.4px)}
+      52% {transform:translateX(202.8px)}
+      54% {transform:translateX(205.8px)}
+      56% {transform:translateX(208.6px)}
+      58% {transform:translateX(211.2px)}
+      60% {transform:translateX(213.4px)}
+      62% {transform:translateX(215.4px)}
+      64% {transform:translateX(217.4px)}
+      66% {transform:translateX(219px)}
+      68% {transform:translateX(220.6px)}
+      70% {transform:translateX(221.8px)}
+      72% {transform:translateX(223px)}
+      74% {transform:translateX(224px)}
+      76% {transform:translateX(224.8px)}
+      78% {transform:translateX(225.6px)}
+      80% {transform:translateX(226.2px)}
+      82% {transform:translateX(226.6px)}
+      84% {transform:translateX(227px)}
+      86% {transform:translateX(227.4px)}
+      88% {transform:translateX(227.6px)}
+      90% {transform:translateX(227.8px)}
+      92% {transform:translateX(227.8px)}
+      94% {transform:translateX(228px)}
+      96% {transform:translateX(228px)}
+      98% {transform:translateX(228px)}
+      100% {transform:translateX(228px)}
+    }
+    .p1{animation-name:p1}
+    .rail1{animation-name:rail1}
+    @keyframes p2 {
+      0% {transform:translate(0px,0px)}
+      2% {transform:translate(5.5px,-3.2px)}
+      4% {transform:translate(11px,-11.7px)}
+      6% {transform:translate(16.6px,-24px)}
+      8% {transform:translate(22.1px,-38.8px)}
+      10% {transform:translate(27.6px,-54.8px)}
+      12% {transform:translate(33.1px,-70.8px)}
+      14% {transform:translate(38.6px,-86.1px)}
+      16% {transform:translate(44.2px,-99.9px)}
+      18% {transform:translate(49.7px,-111.7px)}
+      20% {transform:translate(55.2px,-121.4px)}
+      22% {transform:translate(60.7px,-128.8px)}
+      24% {transform:translate(66.2px,-134px)}
+      26% {transform:translate(71.8px,-137.1px)}
+      28% {transform:translate(77.3px,-138.3px)}
+      30% {transform:translate(82.8px,-138px)}
+      32% {transform:translate(88.3px,-136.5px)}
+      34% {transform:translate(93.8px,-134px)}
+      36% {transform:translate(99.4px,-131px)}
+      38% {transform:translate(104.9px,-127.6px)}
+      40% {transform:translate(110.4px,-124.2px)}
+      42% {transform:translate(115.9px,-120.9px)}
+      44% {transform:translate(121.4px,-117.8px)}
+      46% {transform:translate(127px,-115.1px)}
+      48% {transform:translate(132.5px,-112.9px)}
+      50% {transform:translate(138px,-111.2px)}
+      52% {transform:translate(143.5px,-110px)}
+      54% {transform:translate(149px,-109.2px)}
+      56% {transform:translate(154.6px,-108.8px)}
+      58% {transform:translate(160.1px,-108.8px)}
+      60% {transform:translate(165.6px,-109.1px)}
+      62% {transform:translate(171.1px,-109.5px)}
+      64% {transform:translate(176.6px,-110.2px)}
+      66% {transform:translate(182.2px,-110.9px)}
+      68% {transform:translate(187.7px,-111.6px)}
+      70% {transform:translate(193.2px,-112.3px)}
+      72% {transform:translate(198.7px,-113px)}
+      74% {transform:translate(204.2px,-113.6px)}
+      76% {transform:translate(209.8px,-114.1px)}
+      78% {transform:translate(215.3px,-114.5px)}
+      80% {transform:translate(220.8px,-114.8px)}
+      82% {transform:translate(226.3px,-115px)}
+      84% {transform:translate(231.8px,-115.1px)}
+      86% {transform:translate(237.4px,-115.1px)}
+      88% {transform:translate(242.9px,-115.1px)}
+      90% {transform:translate(248.4px,-115px)}
+      92% {transform:translate(253.9px,-114.9px)}
+      94% {transform:translate(259.4px,-114.7px)}
+      96% {transform:translate(265px,-114.6px)}
+      98% {transform:translate(270.5px,-114.4px)}
+      100% {transform:translate(276px,-114.3px)}
+    }
+    @keyframes rail2 {
+      0% {transform:translateX(0px)}
+      2% {transform:translateX(6.4px)}
+      4% {transform:translateX(23.4px)}
+      6% {transform:translateX(48px)}
+      8% {transform:translateX(77.6px)}
+      10% {transform:translateX(109.6px)}
+      12% {transform:translateX(141.6px)}
+      14% {transform:translateX(172.2px)}
+      16% {transform:translateX(199.8px)}
+      18% {transform:translateX(223.4px)}
+      20% {transform:translateX(242.8px)}
+      22% {transform:translateX(257.6px)}
+      24% {transform:translateX(268px)}
+      26% {transform:translateX(274.2px)}
+      28% {transform:translateX(276.6px)}
+      30% {transform:translateX(276px)}
+      32% {transform:translateX(273px)}
+      34% {transform:translateX(268px)}
+      36% {transform:translateX(262px)}
+      38% {transform:translateX(255.2px)}
+      40% {transform:translateX(248.4px)}
+      42% {transform:translateX(241.8px)}
+      44% {transform:translateX(235.6px)}
+      46% {transform:translateX(230.2px)}
+      48% {transform:translateX(225.8px)}
+      50% {transform:translateX(222.4px)}
+      52% {transform:translateX(220px)}
+      54% {transform:translateX(218.4px)}
+      56% {transform:translateX(217.6px)}
+      58% {transform:translateX(217.6px)}
+      60% {transform:translateX(218.2px)}
+      62% {transform:translateX(219px)}
+      64% {transform:translateX(220.4px)}
+      66% {transform:translateX(221.8px)}
+      68% {transform:translateX(223.2px)}
+      70% {transform:translateX(224.6px)}
+      72% {transform:translateX(226px)}
+      74% {transform:translateX(227.2px)}
+      76% {transform:translateX(228.2px)}
+      78% {transform:translateX(229px)}
+      80% {transform:translateX(229.6px)}
+      82% {transform:translateX(230px)}
+      84% {transform:translateX(230.2px)}
+      86% {transform:translateX(230.2px)}
+      88% {transform:translateX(230.2px)}
+      90% {transform:translateX(230px)}
+      92% {transform:translateX(229.8px)}
+      94% {transform:translateX(229.4px)}
+      96% {transform:translateX(229.2px)}
+      98% {transform:translateX(228.8px)}
+      100% {transform:translateX(228.6px)}
+    }
+    .p2{animation-name:p2}
+    .rail2{animation-name:rail2}
+    @media(prefers-reduced-motion:reduce){.move{animation:none}}
+  </style>
+  <rect class="bg" width="1128" height="324" rx="24"/>
+  <path d="M376 43v238M752 43v238" class="rule"/>
+
+  <g transform="translate(50 224)">
+    <text x="0" y="-164" class="name">Linear</text>
+    <path d="M0 -114h276M0 -57h276M138 0v-139M276 0v-139" class="guide"/>
+    <path d="M0 -139V0H276" class="rule"/>
+    <path d="M0,0 2.8,-1.1 5.5,-2.3 8.3,-3.4 11,-4.6 13.8,-5.7 16.6,-6.8 19.3,-8 22.1,-9.1 24.8,-10.3 27.6,-11.4 30.4,-12.5 33.1,-13.7 35.9,-14.8 38.6,-16 41.4,-17.1 44.2,-18.2 46.9,-19.4 49.7,-20.5 52.4,-21.7 55.2,-22.8 58,-23.9 60.7,-25.1 63.5,-26.2 66.2,-27.4 69,-28.5 71.8,-29.6 74.5,-30.8 77.3,-31.9 80,-33.1 82.8,-34.2 85.6,-35.3 88.3,-36.5 91.1,-37.6 93.8,-38.8 96.6,-39.9 99.4,-41 102.1,-42.2 104.9,-43.3 107.6,-44.5 110.4,-45.6 113.2,-46.7 115.9,-47.9 118.7,-49 121.4,-50.2 124.2,-51.3 127,-52.4 129.7,-53.6 132.5,-54.7 135.2,-55.9 138,-57 140.8,-58.1 143.5,-59.3 146.3,-60.4 149,-61.6 151.8,-62.7 154.6,-63.8 157.3,-65 160.1,-66.1 162.8,-67.3 165.6,-68.4 168.4,-69.5 171.1,-70.7 173.9,-71.8 176.6,-73 179.4,-74.1 182.2,-75.2 184.9,-76.4 187.7,-77.5 190.4,-78.7 193.2,-79.8 196,-80.9 198.7,-82.1 201.5,-83.2 204.2,-84.4 207,-85.5 209.8,-86.6 212.5,-87.8 215.3,-88.9 218,-90.1 220.8,-91.2 223.6,-92.3 226.3,-93.5 229.1,-94.6 231.8,-95.8 234.6,-96.9 237.4,-98 240.1,-99.2 242.9,-100.3 245.6,-101.5 248.4,-102.6 251.2,-103.7 253.9,-104.9 256.7,-106 259.4,-107.2 262.2,-108.3 265,-109.4 267.7,-110.6 270.5,-111.7 273.2,-112.9 276,-114" fill="none" stroke="#f55710" stroke-linecap="round" stroke-width="5"/>
+    <g class="move p0"><circle r="10" class="ink" stroke-width="4"/></g>
+    <path d="M0 48h276" class="rule" stroke-linecap="round" stroke-width="5"/>
+    <g class="move rail0"><rect x="-6" y="36" rx="12" width="42" height="24" fill="#ff5b14"/></g>
+  </g>
+  <g transform="translate(426 224)">
+    <text x="0" y="-164" class="name">Ease-out</text>
+    <path d="M0 -114h276M0 -57h276M138 0v-139M276 0v-139" class="guide"/>
+    <path d="M0 -139V0H276" class="rule"/>
+    <path d="M0,0 2.8,-3.4 5.5,-6.7 8.3,-10 11,-13.1 13.8,-16.3 16.6,-19.3 19.3,-22.3 22.1,-25.2 24.8,-28.1 27.6,-30.9 30.4,-33.6 33.1,-36.3 35.9,-38.9 38.6,-41.5 41.4,-44 44.2,-46.4 46.9,-48.8 49.7,-51.1 52.4,-53.4 55.2,-55.6 58,-57.8 60.7,-59.9 63.5,-62 66.2,-64 69,-65.9 71.8,-67.8 74.5,-69.7 77.3,-71.4 80,-73.2 82.8,-74.9 85.6,-76.5 88.3,-78.2 91.1,-79.7 93.8,-81.2 96.6,-82.7 99.4,-84.1 102.1,-85.5 104.9,-86.8 107.6,-88.1 110.4,-89.4 113.2,-90.6 115.9,-91.8 118.7,-92.9 121.4,-94 124.2,-95 127,-96 129.7,-97 132.5,-98 135.2,-98.9 138,-99.7 140.8,-100.6 143.5,-101.4 146.3,-102.2 149,-102.9 151.8,-103.6 154.6,-104.3 157.3,-104.9 160.1,-105.6 162.8,-106.1 165.6,-106.7 168.4,-107.2 171.1,-107.7 173.9,-108.2 176.6,-108.7 179.4,-109.1 182.2,-109.5 184.9,-109.9 187.7,-110.3 190.4,-110.6 193.2,-110.9 196,-111.2 198.7,-111.5 201.5,-111.8 204.2,-112 207,-112.2 209.8,-112.4 212.5,-112.6 215.3,-112.8 218,-112.9 220.8,-113.1 223.6,-113.2 226.3,-113.3 229.1,-113.4 231.8,-113.5 234.6,-113.6 237.4,-113.7 240.1,-113.7 242.9,-113.8 245.6,-113.8 248.4,-113.9 251.2,-113.9 253.9,-113.9 256.7,-114 259.4,-114 262.2,-114 265,-114 267.7,-114 270.5,-114 273.2,-114 276,-114" fill="none" stroke="#f55710" stroke-linecap="round" stroke-width="5"/>
+    <g class="move p1"><circle r="10" class="ink" stroke-width="4"/></g>
+    <path d="M0 48h276" class="rule" stroke-linecap="round" stroke-width="5"/>
+    <g class="move rail1"><rect x="-6" y="36" rx="12" width="42" height="24" fill="#ff5b14"/></g>
+  </g>
+  <g transform="translate(802 224)">
+    <text x="0" y="-164" class="name">Spring</text>
+    <path d="M0 -114h276M0 -57h276M138 0v-139M276 0v-139" class="guide"/>
+    <path d="M0 -139V0H276" class="rule"/>
+    <path d="M0,0 2.8,-0.8 5.5,-3.2 8.3,-6.9 11,-11.7 13.8,-17.5 16.6,-24 19.3,-31.2 22.1,-38.8 24.8,-46.7 27.6,-54.8 30.4,-62.9 33.1,-70.8 35.9,-78.6 38.6,-86.1 41.4,-93.2 44.2,-99.9 46.9,-106.1 49.7,-111.7 52.4,-116.9 55.2,-121.4 58,-125.4 60.7,-128.8 63.5,-131.7 66.2,-134 69,-135.8 71.8,-137.1 74.5,-137.9 77.3,-138.3 80,-138.3 82.8,-138 85.6,-137.4 88.3,-136.5 91.1,-135.4 93.8,-134 96.6,-132.6 99.4,-131 102.1,-129.3 104.9,-127.6 107.6,-125.9 110.4,-124.2 113.2,-122.5 115.9,-120.9 118.7,-119.3 121.4,-117.8 124.2,-116.4 127,-115.1 129.7,-114 132.5,-112.9 135.2,-112 138,-111.2 140.8,-110.5 143.5,-110 146.3,-109.5 149,-109.2 151.8,-109 154.6,-108.8 157.3,-108.8 160.1,-108.8 162.8,-108.9 165.6,-109.1 168.4,-109.3 171.1,-109.5 173.9,-109.8 176.6,-110.2 179.4,-110.5 182.2,-110.9 184.9,-111.2 187.7,-111.6 190.4,-112 193.2,-112.3 196,-112.7 198.7,-113 201.5,-113.3 204.2,-113.6 207,-113.9 209.8,-114.1 212.5,-114.3 215.3,-114.5 218,-114.7 220.8,-114.8 223.6,-114.9 226.3,-115 229.1,-115 231.8,-115.1 234.6,-115.1 237.4,-115.1 240.1,-115.1 242.9,-115.1 245.6,-115 248.4,-115 251.2,-114.9 253.9,-114.9 256.7,-114.8 259.4,-114.7 262.2,-114.6 265,-114.6 267.7,-114.5 270.5,-114.4 273.2,-114.3 276,-114.3" fill="none" stroke="#f55710" stroke-linecap="round" stroke-width="5"/>
+    <g class="move p2"><circle r="10" class="ink" stroke-width="4"/></g>
+    <path d="M0 48h276" class="rule" stroke-linecap="round" stroke-width="5"/>
+    <g class="move rail2"><rect x="-6" y="36" rx="12" width="42" height="24" fill="#ff5b14"/></g>
+  </g>
+</svg>
